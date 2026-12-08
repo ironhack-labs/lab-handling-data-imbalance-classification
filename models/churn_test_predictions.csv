@@ -1,0 +1,1410 @@
+tenure,SeniorCitizen,MonthlyCharges,TotalCharges,Contract,OnlineSecurity,TechSupport,Partner,Dependents,actual_churn,pred_proba,pred_label
+72,0,114.05,8468.2,Two year,Yes,Yes,Yes,Yes,0,0.004548038990878832,0
+8,1,100.15,908.55,Month-to-month,No,Yes,No,No,0,0.7742951908429629,1
+41,0,78.35,3211.2,One year,Yes,No,Yes,Yes,0,0.23383982573577367,0
+18,0,78.2,1468.75,Month-to-month,No,Yes,Yes,No,0,0.3176892746399907,1
+72,0,82.65,5919.35,Two year,Yes,No,Yes,No,0,0.0007130988537759765,0
+21,0,99.85,1992.55,Month-to-month,No,No,No,No,0,0.7931747196521755,1
+21,0,99.15,1956.4,Month-to-month,No,Yes,No,No,0,0.6976573706878542,1
+19,0,24.1,439.2,Month-to-month,No internet service,No internet service,No,Yes,0,0.06574209514602081,0
+61,0,19.75,1311.6,Two year,No internet service,No internet service,Yes,Yes,0,0.031212796254169044,0
+17,1,45.05,770.6,Month-to-month,No,No,No,No,1,0.44956344508940893,1
+70,0,106.05,7554.05,Month-to-month,Yes,No,Yes,Yes,0,0.40470808044603895,1
+72,1,114.85,8317.95,Two year,Yes,Yes,Yes,No,0,0.0011616225810665416,0
+49,0,30.2,1453.1,Month-to-month,No,No,No,No,0,0.14811861331901816,0
+11,1,84.8,906.85,Month-to-month,No,No,No,No,1,0.6371817881418256,1
+19,0,48.8,953.65,Month-to-month,No,Yes,No,Yes,0,0.11411789774095465,0
+72,0,84.5,6130.85,Two year,No,No,Yes,Yes,0,0.035592118004817055,0
+8,0,19.5,159.35,Two year,No internet service,No internet service,Yes,Yes,0,0.0013004645817183884,0
+15,0,91.0,1430.05,Month-to-month,No,No,No,Yes,0,0.5975041494496443,1
+67,0,105.7,6816.95,One year,No,No,Yes,No,0,0.3127593480731773,1
+26,0,35.4,978.6,One year,Yes,No,Yes,No,0,0.059982508483894074,0
+2,1,74.85,156.4,Month-to-month,No,No,No,No,1,0.6149073915452686,1
+21,0,28.5,629.35,Month-to-month,Yes,No,Yes,No,0,0.24044575704325075,0
+49,0,20.05,923.1,One year,No internet service,No internet service,Yes,No,0,0.00648347106875254,0
+21,0,19.8,350.1,One year,No internet service,No internet service,Yes,Yes,0,0.04835091013387065,0
+51,0,69.15,3649.6,Month-to-month,No,No,Yes,No,0,0.1120591190968315,0
+16,1,54.55,825.1,Month-to-month,Yes,No,Yes,No,0,0.43526558469174303,1
+22,0,89.25,1907.85,Month-to-month,No,No,No,No,1,0.49909163857431654,1
+13,0,102.25,1359.0,Month-to-month,No,No,Yes,No,1,0.6275519620923473,1
+43,0,25.1,1070.15,Two year,No internet service,No internet service,No,Yes,0,0.020466405586611464,0
+3,0,89.45,240.45,Month-to-month,No,No,No,No,1,0.7290952115977574,1
+54,1,90.05,4931.8,Month-to-month,No,No,No,No,0,0.3215609475209248,1
+1,0,24.2,24.2,Month-to-month,No,No,No,Yes,0,0.5223867224590472,1
+69,0,20.55,1403.1,One year,No internet service,No internet service,Yes,Yes,0,0.0008174138850887694,0
+62,0,23.4,1429.65,Two year,No internet service,No internet service,No,No,0,0.001014712516052689,0
+2,0,90.4,168.2,Month-to-month,No,No,No,No,1,0.8035702015972069,1
+62,1,96.1,6019.35,Month-to-month,No,No,Yes,Yes,0,0.17113952593442747,0
+2,1,44.95,85.15,Month-to-month,No,No,No,No,1,0.5292895984180814,1
+69,0,19.9,1356.7,Two year,No internet service,No internet service,Yes,Yes,0,0.0006441702340323765,0
+1,0,74.5,74.5,Month-to-month,No,No,No,No,1,0.7846444803579805,1
+31,0,55.25,1715.65,Month-to-month,No,Yes,No,No,1,0.0574136095883685,0
+69,1,20.3,1356.3,Two year,No internet service,No internet service,No,No,0,0.0011625973166131632,0
+2,0,91.45,171.45,Month-to-month,No,No,Yes,No,0,0.7908776682972956,1
+33,0,70.4,2406.1,Month-to-month,No,No,No,No,0,0.5872356558542408,1
+3,0,19.6,55.25,Month-to-month,No internet service,No internet service,Yes,No,0,0.11417080466513514,0
+44,0,65.4,2774.55,One year,Yes,Yes,No,No,0,0.04661930534978572,0
+10,0,110.1,1043.3,Month-to-month,Yes,Yes,No,No,1,0.703152458616612,1
+8,0,75.25,576.7,Month-to-month,No,No,No,No,0,0.48544561413781806,1
+8,0,66.65,520.95,Month-to-month,No,Yes,No,No,0,0.26557055379413974,1
+69,0,20.35,1442.65,One year,No internet service,No internet service,Yes,Yes,0,0.0005206881246877302,0
+23,0,75.6,1758.6,Month-to-month,No,No,No,No,1,0.2607517827360435,1
+66,0,25.1,1697.7,Two year,No internet service,No internet service,No,No,0,0.005280072625486463,0
+1,0,102.45,102.45,Month-to-month,Yes,No,Yes,Yes,1,0.760812480728444,1
+3,0,19.95,58.0,Month-to-month,No internet service,No internet service,No,No,0,0.1271718890278646,0
+5,0,51.0,286.8,Month-to-month,No,Yes,No,Yes,0,0.42823359140944445,1
+1,0,51.2,51.2,Month-to-month,Yes,No,No,Yes,0,0.36910671431936737,1
+9,0,77.65,714.15,Month-to-month,No,No,No,No,1,0.48404634019333,1
+36,0,63.7,2188.5,One year,Yes,No,Yes,Yes,0,0.05032408206142132,0
+68,0,85.5,5696.6,One year,Yes,No,Yes,Yes,0,0.08094449164405033,0
+35,0,40.9,1383.6,One year,No,Yes,Yes,Yes,0,0.06338531410158614,0
+60,0,20.55,1205.05,Two year,No internet service,No internet service,Yes,Yes,0,0.003030998192637325,0
+72,0,74.55,5430.65,Two year,Yes,Yes,Yes,Yes,0,0.0007372451027136779,0
+45,0,20.4,930.45,One year,No internet service,No internet service,No,No,1,0.004677807088099484,0
+37,0,91.2,3247.55,One year,No,No,Yes,Yes,0,0.21578460347956235,0
+7,0,50.7,350.35,Month-to-month,Yes,No,Yes,Yes,0,0.261097265481858,1
+4,0,50.7,151.3,Month-to-month,No,No,No,No,1,0.49243953145923847,1
+1,0,54.9,54.9,Month-to-month,Yes,No,No,No,1,0.44148607347117164,1
+4,0,60.4,272.15,Month-to-month,Yes,Yes,No,No,1,0.14692129093071662,0
+18,0,49.55,878.35,Month-to-month,No,No,Yes,No,1,0.2757444614596424,1
+12,0,74.05,872.65,One year,No,Yes,No,No,1,0.15972905218168348,0
+1,0,80.05,80.05,Month-to-month,No,No,Yes,Yes,1,0.9031331017362166,1
+72,0,25.0,1738.9,Two year,No internet service,No internet service,Yes,Yes,0,9.95066990147488e-05,0
+42,0,20.25,835.5,Two year,No internet service,No internet service,Yes,No,0,0.0007391351349394891,0
+24,1,76.1,1712.7,Month-to-month,No,No,No,No,1,0.3616198787932859,1
+26,0,78.95,2034.25,One year,No,No,Yes,Yes,0,0.092289105549626,0
+68,0,73.0,5163.0,One year,Yes,No,Yes,Yes,0,0.08607401050552065,0
+17,0,19.9,323.15,One year,No internet service,No internet service,No,No,0,0.021790915742949675,0
+59,0,111.1,6555.2,Two year,Yes,Yes,Yes,Yes,0,0.15246969697886673,0
+13,0,74.4,896.75,Month-to-month,No,No,Yes,Yes,1,0.3625151518089275,1
+2,0,20.45,42.45,Month-to-month,No internet service,No internet service,No,No,0,0.048482750598259364,0
+67,0,19.65,1335.2,Two year,No internet service,No internet service,Yes,No,0,0.003727761297158358,0
+17,0,20.05,337.9,One year,No internet service,No internet service,No,No,0,0.02181817269656503,0
+71,0,80.1,5585.4,Two year,Yes,Yes,Yes,No,0,0.0025919903636626627,0
+17,0,98.6,1704.95,One year,No,Yes,Yes,Yes,1,0.2462202279691277,0
+1,0,89.55,89.55,Month-to-month,No,No,No,No,1,0.8442946378253003,1
+6,0,19.7,94.45,One year,No internet service,No internet service,Yes,Yes,0,0.033300341783421804,0
+61,0,114.1,7132.15,Month-to-month,No,Yes,Yes,No,0,0.04742060774506084,0
+6,0,73.85,401.3,Month-to-month,No,No,No,No,0,0.6024714149076321,1
+1,1,25.05,25.05,Month-to-month,No,No,No,No,1,0.7957004334846409,1
+21,0,102.8,2110.15,Month-to-month,No,Yes,Yes,Yes,1,0.41883024546906544,1
+60,0,110.8,6640.7,Two year,No,Yes,Yes,No,0,0.04579754405516829,0
+20,1,85.8,1727.5,Month-to-month,No,No,No,No,1,0.49843025516645556,1
+22,0,95.9,2234.95,Month-to-month,Yes,Yes,Yes,No,0,0.5433792773572919,1
+40,0,20.6,827.3,Two year,No internet service,No internet service,No,No,0,0.0006736406395931773,0
+23,0,74.95,1710.45,Month-to-month,No,No,No,No,1,0.31464556014482015,1
+1,0,45.95,45.95,Month-to-month,No,No,No,Yes,1,0.6799326785654071,1
+46,0,38.25,1755.35,Two year,Yes,Yes,No,No,0,0.011970133320063548,0
+5,0,69.95,320.4,Month-to-month,No,No,Yes,Yes,0,0.45113555617284173,1
+68,1,20.0,1396.0,Two year,No internet service,No internet service,No,No,0,0.00039665297349821926,0
+1,1,25.2,25.2,Month-to-month,No,No,No,No,1,0.7957004334846409,1
+2,0,20.1,43.15,Month-to-month,No internet service,No internet service,Yes,No,0,0.07976101600234307,0
+14,1,104.85,1531.4,Month-to-month,No,No,No,No,1,0.7370256607207201,1
+10,0,70.0,740.0,Month-to-month,No,No,No,No,1,0.49561149396077314,1
+13,0,78.3,1033.95,Month-to-month,No,No,No,Yes,0,0.4150060599005165,1
+34,0,109.8,3587.25,Month-to-month,Yes,No,No,No,1,0.11382768767599502,0
+18,0,57.45,990.85,Month-to-month,No,No,Yes,Yes,1,0.19089155564605953,0
+71,0,19.7,1301.1,Two year,No internet service,No internet service,Yes,Yes,0,0.0006586445634738382,0
+70,0,110.5,7752.05,Two year,No,Yes,Yes,No,0,0.1426426111762567,0
+52,0,64.3,3410.6,One year,Yes,No,Yes,No,0,0.029642672259332467,0
+68,0,105.25,7173.15,Two year,Yes,No,Yes,Yes,0,0.04691316165416685,0
+38,0,19.6,717.3,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.07679375434707883,0
+58,0,24.5,1497.9,One year,No internet service,No internet service,Yes,Yes,0,0.008624408153950842,0
+3,0,90.7,237.65,Month-to-month,No,No,No,No,0,0.7611066539663336,1
+14,0,48.8,664.4,Month-to-month,No,Yes,Yes,No,0,0.37625095578429624,1
+2,0,24.9,49.7,Month-to-month,No,No,No,No,0,0.4919681537515469,1
+1,0,24.8,24.8,Month-to-month,No,No,Yes,No,1,0.5832102646165005,1
+72,1,107.4,7748.75,Two year,Yes,Yes,No,No,0,0.0019920021679834636,0
+3,0,43.3,123.65,Month-to-month,No,No,No,No,1,0.4210167048856954,1
+13,0,80.0,1029.35,Month-to-month,Yes,No,No,No,0,0.34355921707168746,1
+72,1,104.1,7447.7,Two year,Yes,Yes,Yes,Yes,0,0.021486252261261937,0
+58,0,20.75,1185.95,Two year,No internet service,No internet service,Yes,No,0,0.03528288527941917,0
+71,1,95.5,6707.15,Two year,No,Yes,Yes,No,0,0.018433812028887397,0
+1,0,76.35,76.35,Month-to-month,No,No,No,No,1,0.9401770558110257,1
+54,0,91.3,4965.0,Two year,Yes,Yes,Yes,Yes,0,0.013961541814815374,0
+39,0,45.05,1790.6,One year,Yes,Yes,No,Yes,0,0.013904471374351796,0
+1,0,70.6,70.6,Month-to-month,No,No,No,No,1,0.6608503895113051,1
+61,0,80.8,4860.85,Two year,Yes,Yes,Yes,No,0,0.004351927000976904,0
+25,0,89.15,2257.75,Month-to-month,No,No,Yes,Yes,1,0.5759002353817942,1
+37,0,91.2,3382.3,Month-to-month,Yes,No,No,No,0,0.10424536808999427,0
+26,1,91.25,2351.8,Month-to-month,No,No,No,No,1,0.5591403880652135,1
+10,0,19.75,208.25,Month-to-month,No internet service,No internet service,No,No,0,0.21252516399637844,0
+1,0,20.4,20.4,Month-to-month,No internet service,No internet service,No,No,1,0.2335148729809527,0
+24,1,40.65,933.3,Month-to-month,No,No,Yes,No,1,0.40359527137677165,1
+65,1,110.35,7246.15,Two year,Yes,Yes,No,No,0,0.08278547961116657,0
+23,0,64.9,1509.8,One year,No,No,No,No,0,0.10637969370362384,0
+49,0,66.15,3199.0,Two year,No,Yes,No,No,0,0.0164260664388771,0
+42,1,55.65,2421.75,Month-to-month,No,No,No,No,0,0.28174106081251377,1
+8,0,20.85,161.65,Two year,No internet service,No internet service,No,No,0,0.0017111960635074457,0
+28,0,54.65,1517.5,Month-to-month,No,Yes,No,No,0,0.031039876694181203,0
+71,0,80.6,5708.2,Two year,Yes,Yes,No,No,0,0.0019185885363328901,0
+69,0,99.45,7007.6,Month-to-month,No,No,Yes,Yes,1,0.4966394747468488,1
+68,0,114.7,7849.85,Two year,Yes,Yes,Yes,Yes,0,0.06473186817516992,0
+64,0,105.4,6794.75,Two year,No,Yes,Yes,No,0,0.026932282222152697,0
+3,1,75.05,202.9,Month-to-month,No,No,No,No,0,0.6184141993326195,1
+66,0,49.4,3251.85,One year,No,Yes,Yes,Yes,0,0.070274637591186,0
+28,0,18.25,534.7,One year,No internet service,No internet service,No,No,0,0.0008377570977498065,0
+67,0,111.05,7321.05,Two year,Yes,Yes,Yes,No,0,0.07025521479615088,0
+46,0,19.6,851.2,Month-to-month,No internet service,No internet service,Yes,No,0,0.05888354096096444,0
+55,0,96.75,5238.9,Month-to-month,Yes,No,Yes,No,1,0.28252457112874785,1
+22,0,69.7,1490.4,Month-to-month,No,No,No,No,0,0.30452329893917757,1
+18,0,87.9,1500.5,Month-to-month,Yes,No,Yes,Yes,0,0.47635186277120817,1
+46,0,40.4,1842.7,Two year,Yes,Yes,Yes,No,0,0.02102915678811372,0
+10,0,78.15,765.15,Month-to-month,Yes,No,Yes,No,0,0.40193642071967367,1
+72,0,99.4,7285.7,Two year,No,No,Yes,No,0,0.03377651802405592,0
+16,0,55.3,875.35,Month-to-month,No,No,No,No,0,0.31847340010957986,1
+3,1,77.0,237.75,Month-to-month,No,No,No,No,1,0.7692085092347988,1
+21,0,26.05,565.75,Month-to-month,No,No,Yes,Yes,0,0.16088593829282835,0
+5,0,78.75,426.35,Month-to-month,No,No,No,No,0,0.725864801741028,1
+1,0,29.95,29.95,Month-to-month,No,No,No,No,1,0.6101202652272418,1
+1,0,45.4,45.4,Month-to-month,No,No,No,No,1,0.5799405353465755,1
+36,1,85.25,3132.75,Month-to-month,No,No,Yes,No,1,0.4663478490967957,1
+64,0,104.05,6605.55,Two year,Yes,Yes,Yes,No,0,0.03298819063003288,0
+30,1,74.85,2181.75,Two year,No,No,Yes,No,0,0.006282218256039135,0
+72,0,19.55,1463.45,Two year,No internet service,No internet service,Yes,Yes,0,7.938834275391998e-05,0
+46,0,20.1,936.85,Two year,No internet service,No internet service,Yes,Yes,0,0.0011968397637568482,0
+45,0,95.2,4285.8,Two year,No,Yes,Yes,No,0,0.030380590310962116,0
+2,0,20.65,38.7,Month-to-month,No internet service,No internet service,No,No,1,0.05667325666624363,0
+34,0,55.0,1885.15,One year,Yes,No,No,No,0,0.03126499724103815,0
+54,0,106.55,5763.3,One year,Yes,No,Yes,No,1,0.3117352629735728,1
+21,0,19.95,416.4,Month-to-month,No internet service,No internet service,No,No,0,0.03902636997210349,0
+65,0,76.15,4929.55,Two year,Yes,Yes,Yes,No,0,0.06925064128518713,0
+20,0,69.8,1540.35,Month-to-month,No,No,Yes,No,0,0.2438016797538775,0
+1,0,79.5,79.5,Month-to-month,No,No,No,No,1,0.9460494197903747,1
+42,0,69.4,3058.3,Month-to-month,Yes,No,Yes,Yes,0,0.20357725769231025,0
+1,0,19.4,19.4,Month-to-month,No internet service,No internet service,No,No,1,0.31836140872488206,1
+20,0,96.55,1901.65,Month-to-month,Yes,Yes,Yes,No,0,0.4392552932931863,1
+11,0,70.2,760.05,Month-to-month,No,No,No,No,0,0.3634139238842722,1
+61,0,25.3,1554.9,Two year,No internet service,No internet service,Yes,No,0,0.02081120382271135,0
+64,0,25.0,1584.8,Two year,No internet service,No internet service,Yes,No,0,0.013995299505146781,0
+25,1,88.4,2191.15,Month-to-month,No,No,Yes,No,0,0.5282528285285891,1
+44,0,50.15,2139.1,Month-to-month,No,No,No,No,0,0.20972187748146565,0
+5,0,69.95,330.15,Month-to-month,No,No,Yes,No,1,0.45076316970546976,1
+48,1,29.9,1388.75,One year,No,No,Yes,Yes,0,0.07907307969629518,0
+6,0,74.9,469.8,Month-to-month,No,No,No,No,1,0.6594812815073401,1
+4,0,50.05,179.35,Month-to-month,No,Yes,Yes,No,1,0.29048628019708606,1
+72,0,19.95,1322.85,Two year,No internet service,No internet service,Yes,Yes,0,0.00011357421873014552,0
+54,0,89.4,4869.5,Month-to-month,No,No,No,No,0,0.31981059887919333,1
+66,0,67.45,4508.65,Month-to-month,Yes,No,Yes,Yes,0,0.08497550244318629,0
+3,0,49.9,130.1,Month-to-month,No,No,No,No,1,0.45499032984952553,1
+19,0,65.35,1231.85,One year,No,Yes,No,No,0,0.10637411755392613,0
+61,0,81.0,4976.15,Two year,No,Yes,Yes,Yes,0,0.0058053532111067814,0
+54,0,89.8,4667.0,Month-to-month,Yes,No,No,No,0,0.18033640241363266,0
+1,0,49.95,49.95,Month-to-month,No,No,No,No,0,0.49980363735634575,1
+19,1,79.85,1471.75,Month-to-month,No,No,No,No,1,0.5557752004315282,1
+24,0,19.75,483.15,Two year,No internet service,No internet service,Yes,No,0,0.001304706268063405,0
+33,1,105.35,3465.05,Month-to-month,No,No,No,Yes,0,0.334100173241167,1
+31,0,83.85,2674.15,Month-to-month,No,No,Yes,No,0,0.5049601639067485,1
+59,0,44.3,2666.75,Month-to-month,No,No,Yes,No,0,0.5500267456820113,1
+20,1,91.0,1859.5,One year,No,No,Yes,No,0,0.20708156566878724,0
+60,1,99.0,6017.9,Month-to-month,No,Yes,Yes,No,0,0.09357101970574482,0
+18,0,80.55,1406.65,Month-to-month,No,No,No,Yes,0,0.5216915463485396,1
+19,0,60.6,1297.8,Month-to-month,Yes,No,No,Yes,0,0.15485092291968794,0
+24,0,19.7,452.55,Two year,No internet service,No internet service,Yes,Yes,0,0.0018171699123875448,0
+9,0,20.25,172.35,One year,No internet service,No internet service,Yes,Yes,0,0.031387668616770184,0
+33,0,24.25,838.5,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.04214822738266352,0
+2,0,19.4,61.05,Month-to-month,No internet service,No internet service,No,No,0,0.11602390287946653,0
+67,0,93.15,6368.2,Two year,No,No,Yes,No,0,0.037097094402705345,0
+52,0,49.75,2535.55,Month-to-month,Yes,No,No,No,0,0.07705562340233253,0
+5,0,19.65,92.05,Month-to-month,No internet service,No internet service,No,No,0,0.10314791538116512,0
+1,0,19.4,19.4,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.38728529468554024,1
+67,0,19.8,1311.3,Two year,No internet service,No internet service,No,No,0,0.0034256632768942486,0
+63,0,99.9,6137.0,One year,No,No,No,No,1,0.5795131840738803,1
+2,1,49.95,107.1,Month-to-month,No,No,No,No,0,0.6025578281703642,1
+25,1,89.05,2177.45,One year,Yes,No,Yes,No,1,0.13046287379391336,0
+19,0,19.95,373.5,Two year,No internet service,No internet service,No,No,0,0.0010753933025550077,0
+62,0,56.15,3487.95,One year,Yes,No,No,Yes,0,0.031064582030960117,0
+23,1,34.65,768.45,Month-to-month,No,No,No,No,0,0.5369874012502516,1
+70,0,64.95,4523.25,Two year,Yes,Yes,Yes,No,0,0.06705237049890288,0
+29,0,94.2,2607.6,Month-to-month,No,Yes,No,No,0,0.3058418061988741,1
+32,0,78.9,2447.95,Month-to-month,No,No,Yes,No,1,0.463147759578009,1
+31,0,65.25,1994.3,Month-to-month,Yes,Yes,No,No,1,0.094978209769104,0
+59,0,95.8,5655.45,Two year,No,No,No,No,0,0.12937702923878283,0
+32,0,64.85,2010.95,One year,No,No,No,No,0,0.09500632301020652,0
+17,0,49.8,836.35,Month-to-month,No,No,Yes,No,0,0.22637055499990516,0
+26,0,20.9,518.3,Month-to-month,No internet service,No internet service,No,No,0,0.025148789457892055,0
+12,0,94.55,1173.55,Month-to-month,No,No,No,No,0,0.8574778799893398,1
+61,0,98.45,6145.2,One year,No,Yes,Yes,Yes,0,0.04757305699965459,0
+71,0,19.6,1416.5,Two year,No internet service,No internet service,Yes,No,0,0.0004986597905227747,0
+9,0,20.45,147.55,Month-to-month,No internet service,No internet service,No,No,0,0.0910616400066742,0
+24,1,104.25,2433.9,Month-to-month,No,No,Yes,No,1,0.6850585212545609,1
+7,1,89.15,574.35,Month-to-month,No,No,No,No,0,0.7283260760140139,1
+41,0,111.15,4507.15,Two year,Yes,Yes,No,Yes,0,0.02743974116760105,0
+20,0,90.2,1776.55,Month-to-month,No,No,Yes,Yes,1,0.4786579629871782,1
+33,0,91.25,2964.05,Month-to-month,No,No,Yes,No,0,0.31974301217308576,1
+56,0,81.8,4534.45,Two year,No,Yes,No,No,0,0.016696783116235077,0
+1,0,74.5,74.5,Month-to-month,No,No,Yes,Yes,1,0.7705180079124923,1
+4,0,76.05,318.9,Month-to-month,No,No,No,No,1,0.7363967491684581,1
+54,0,111.1,6014.85,Month-to-month,No,Yes,No,No,1,0.20370573797337907,0
+8,0,68.55,564.35,Month-to-month,No,Yes,Yes,Yes,0,0.2961454787381095,1
+58,0,45.0,2689.35,One year,No,No,Yes,No,0,0.3302222222356555,1
+34,0,100.85,3527.3,Month-to-month,No,No,Yes,No,0,0.5185547937413992,1
+2,1,30.4,78.65,Month-to-month,No,No,No,No,1,0.7698442207082784,1
+25,0,95.9,2448.75,Month-to-month,No,No,No,Yes,1,0.7020994813566208,1
+68,0,89.95,5974.3,Two year,No,No,Yes,No,0,0.04080435098428912,0
+71,0,105.15,7555.0,Two year,No,No,Yes,No,0,0.21835268244671724,0
+1,0,59.2,59.2,Month-to-month,No,No,No,Yes,1,0.5379320922215346,1
+13,0,98.15,1230.25,Month-to-month,Yes,No,No,No,1,0.8392802040423323,1
+5,0,84.5,453.75,Month-to-month,Yes,No,Yes,Yes,1,0.4935047964460512,1
+22,0,20.85,450.65,One year,No internet service,No internet service,No,No,0,0.01514863845366975,0
+10,0,26.1,225.55,Two year,No internet service,No internet service,Yes,Yes,0,0.002193533330144883,0
+55,1,74.0,4052.4,Month-to-month,No,No,Yes,No,0,0.3376798478543109,1
+27,0,20.55,583.3,One year,No internet service,No internet service,Yes,Yes,0,0.004893264015051787,0
+10,0,18.85,163.2,Month-to-month,No internet service,No internet service,No,No,0,0.008501572365585864,0
+23,0,20.85,473.9,Month-to-month,No internet service,No internet service,No,No,0,0.024965177270715757,0
+70,0,84.1,5979.7,Two year,No,Yes,Yes,Yes,0,0.006234666577502951,0
+5,0,46.0,221.7,Month-to-month,No,No,No,Yes,1,0.5282437390503877,1
+24,0,19.55,470.2,Two year,No internet service,No internet service,No,No,0,0.0007136743503785302,0
+8,0,20.2,140.95,One year,No internet service,No internet service,No,No,0,0.04252194655228201,0
+19,0,88.8,1672.35,Month-to-month,Yes,Yes,Yes,No,0,0.2808140817024013,1
+43,1,100.55,4304.0,One year,No,No,Yes,No,0,0.3456771057119246,1
+67,1,101.4,6841.05,Month-to-month,No,No,No,No,0,0.4634143131269849,1
+4,0,55.3,238.5,Month-to-month,No,No,No,No,0,0.35473166331155725,1
+59,0,113.75,6561.25,Two year,Yes,Yes,Yes,No,0,0.1413103183048628,0
+72,0,25.4,1710.9,Two year,No internet service,No internet service,Yes,No,0,0.0009278972266828932,0
+19,0,20.0,377.55,Month-to-month,No internet service,No internet service,No,Yes,0,0.07918888274899896,0
+1,0,73.5,73.5,Month-to-month,No,No,No,No,1,0.7989254921943499,1
+30,0,51.2,1561.5,Month-to-month,No,Yes,Yes,Yes,1,0.05519561020533895,0
+2,0,74.4,139.4,Month-to-month,Yes,No,Yes,No,1,0.4969749787643458,1
+60,0,65.85,3928.3,One year,Yes,Yes,Yes,Yes,0,0.005220297708392379,0
+44,0,111.5,4915.15,Month-to-month,Yes,No,No,No,0,0.17951787640943148,0
+1,0,48.6,48.6,Month-to-month,No,No,No,No,0,0.7294361075808758,1
+3,0,29.9,92.25,Month-to-month,No,Yes,Yes,No,0,0.30441050786148754,1
+71,1,24.85,1901.0,Two year,No internet service,No internet service,Yes,No,0,0.0003478200394547773,0
+2,0,49.2,103.7,Month-to-month,No,No,No,No,0,0.5443274292150329,1
+1,0,25.85,25.85,One year,No,No,No,No,0,0.20801354448014828,0
+72,0,115.5,8425.15,Two year,Yes,Yes,Yes,Yes,0,0.004886184220861654,0
+6,0,85.95,514.6,Month-to-month,No,No,No,No,0,0.7888826354812244,1
+1,0,85.55,85.55,Month-to-month,No,No,No,No,1,0.8990333017710891,1
+20,1,89.95,1648.45,Month-to-month,No,No,No,No,0,0.5579866253427317,1
+1,0,88.35,88.35,Month-to-month,No,No,No,No,1,0.8943070458652234,1
+12,0,20.05,265.45,Month-to-month,No internet service,No internet service,No,No,0,0.11871765066646739,0
+9,0,24.95,190.25,Month-to-month,No,No,No,No,0,0.2821717945310612,1
+12,0,20.1,223.6,Month-to-month,No internet service,No internet service,No,No,0,0.14715541422627162,0
+1,0,49.9,49.9,Month-to-month,No,Yes,No,No,0,0.2540017141339469,1
+17,0,19.65,351.55,One year,No internet service,No internet service,No,No,0,0.01789140870912125,0
+12,0,79.55,958.25,Month-to-month,No,Yes,No,No,0,0.4439495940055316,1
+12,0,106.7,1253.9,Month-to-month,No,No,No,No,1,0.49427624076822213,1
+15,0,55.7,899.8,Month-to-month,Yes,No,No,No,1,0.27057283141056854,1
+71,0,99.0,6994.6,Two year,Yes,No,Yes,No,0,0.008894581542521774,0
+30,0,85.0,2624.25,Month-to-month,No,No,Yes,No,1,0.4924197148350787,1
+33,0,20.15,682.15,One year,No internet service,No internet service,No,Yes,0,0.01943861978750015,0
+1,0,19.9,19.9,Month-to-month,No internet service,No internet service,No,No,0,0.49175244945477825,1
+62,0,70.45,4300.45,Month-to-month,No,No,Yes,Yes,0,0.08881688816317486,0
+72,0,116.8,8456.75,Two year,Yes,Yes,Yes,Yes,0,0.012633597504992546,0
+30,0,66.3,1923.5,Month-to-month,Yes,Yes,Yes,Yes,0,0.05942218734304331,0
+3,0,20.55,57.4,One year,No internet service,No internet service,No,Yes,0,0.03628432134568819,0
+28,0,90.45,2509.25,One year,No,Yes,Yes,Yes,0,0.13184701450391145,0
+30,0,94.3,2679.7,Month-to-month,Yes,No,No,No,0,0.4996705443711931,1
+12,0,19.0,233.55,Month-to-month,No internet service,No internet service,Yes,Yes,1,0.007298400906042689,0
+51,0,24.6,1266.4,One year,No internet service,No internet service,No,No,0,0.02498783692210003,0
+15,0,45.9,693.45,One year,Yes,Yes,No,No,0,0.08309328863581868,0
+72,0,25.1,1790.8,Two year,No internet service,No internet service,Yes,Yes,0,9.95066990147488e-05,0
+32,0,108.15,3432.9,Month-to-month,Yes,Yes,No,No,1,0.07936627984507767,0
+6,1,74.1,450.9,Month-to-month,Yes,No,No,No,0,0.41988833147066995,1
+63,0,70.8,4448.8,One year,Yes,Yes,Yes,No,0,0.0051162143042915754,0
+11,1,95.15,997.65,Month-to-month,No,No,No,No,1,0.7152603927792806,1
+19,0,61.55,1093.2,Month-to-month,No,Yes,No,No,0,0.1826354200119391,0
+64,0,73.05,4688.65,One year,Yes,No,Yes,Yes,0,0.09201490707560724,0
+7,0,69.45,477.05,One year,Yes,No,Yes,Yes,0,0.06226177077265917,0
+4,1,20.05,91.45,Month-to-month,No internet service,No internet service,No,No,0,0.2350450827000887,0
+7,0,19.95,147.5,Month-to-month,No internet service,No internet service,No,No,0,0.15711000072899112,0
+4,0,90.4,356.65,Month-to-month,No,Yes,No,No,0,0.7727609832149156,1
+3,0,74.55,233.65,Month-to-month,Yes,No,No,No,0,0.30844023203149157,1
+65,1,53.5,3517.9,Two year,No,No,No,No,0,0.07108790350687826,0
+42,0,63.7,2763.35,One year,Yes,Yes,Yes,Yes,0,0.06548464785629061,0
+26,0,75.0,1908.35,One year,Yes,Yes,No,No,0,0.06930109204239256,0
+48,0,25.05,1171.5,One year,No internet service,No internet service,No,No,0,0.044887968836950155,0
+69,0,99.35,6856.45,Two year,No,Yes,Yes,Yes,0,0.00813187080743167,0
+17,0,44.45,792.15,One year,Yes,No,Yes,Yes,0,0.05546262049464005,0
+1,0,21.0,21.0,Month-to-month,No internet service,No internet service,Yes,Yes,1,0.4742410872784465,1
+4,0,76.65,333.6,Month-to-month,No,No,No,No,1,0.7363967491684581,1
+34,1,96.35,3190.25,Month-to-month,No,Yes,No,No,0,0.3266920429275692,1
+2,0,70.35,139.25,Month-to-month,No,No,No,No,0,0.5486263744059584,1
+1,0,50.45,50.45,Month-to-month,No,No,Yes,Yes,1,0.6532556986500988,1
+12,0,20.3,246.7,Month-to-month,No internet service,No internet service,No,No,0,0.12948976107509236,0
+38,0,69.5,2625.25,Month-to-month,No,No,No,No,0,0.30000402427500844,1
+31,0,80.55,2471.6,Two year,No,Yes,Yes,Yes,0,0.007285693253819471,0
+67,0,108.75,7156.2,Two year,Yes,Yes,Yes,Yes,1,0.18238856303317522,0
+22,0,88.75,1885.15,Month-to-month,No,No,Yes,Yes,0,0.44578883915404954,1
+63,0,81.2,4965.1,One year,No,Yes,Yes,No,0,0.00630382561793017,0
+70,0,79.6,5589.45,Two year,Yes,Yes,No,No,0,0.016420208662874438,0
+1,0,20.45,20.45,Month-to-month,No internet service,No internet service,No,No,0,0.23529101449971968,0
+49,0,100.45,4941.8,One year,No,No,Yes,Yes,1,0.20136026062792825,0
+71,1,89.45,6435.25,Two year,No,No,Yes,No,0,0.024594047129370245,0
+23,0,66.25,1533.8,One year,Yes,Yes,Yes,Yes,0,0.060191213662997886,0
+72,0,90.8,6397.6,Two year,Yes,Yes,Yes,Yes,0,0.0004181212176806191,0
+72,0,71.45,5025.85,Two year,Yes,No,Yes,Yes,0,0.000982379132351789,0
+2,0,69.75,144.55,Month-to-month,No,No,No,No,1,0.48580107015556445,1
+42,0,59.65,2536.55,Month-to-month,Yes,No,No,No,0,0.20782865498798547,0
+47,0,19.75,948.9,Two year,No internet service,No internet service,Yes,Yes,0,0.008491958291273183,0
+29,0,19.85,535.05,One year,No internet service,No internet service,No,Yes,0,0.008820445264379457,0
+72,0,63.8,4684.3,Two year,Yes,Yes,Yes,Yes,0,0.0030915518507440764,0
+1,0,69.55,69.55,Month-to-month,No,No,No,No,1,0.930895410304957,1
+40,0,51.1,2092.9,Month-to-month,No,Yes,No,No,0,0.1335997732611052,0
+1,0,62.05,62.05,Month-to-month,No,Yes,No,No,1,0.3614130870650141,1
+1,1,85.0,85.0,Month-to-month,No,No,No,No,1,0.9354430223870267,1
+70,0,98.3,6859.5,Two year,No,No,Yes,Yes,1,0.04020195942197689,0
+49,0,19.9,1022.6,Two year,No internet service,No internet service,No,No,0,0.003863680164554228,0
+17,0,76.65,1313.55,Month-to-month,No,No,No,No,1,0.18041499724646706,0
+33,0,66.4,2245.4,Month-to-month,No,No,No,No,0,0.29215277647560983,1
+17,1,100.45,1622.45,Month-to-month,No,No,Yes,No,1,0.5120878626542257,1
+21,0,75.9,1549.75,One year,Yes,No,Yes,Yes,0,0.10568369497108134,0
+35,0,85.95,3110.1,One year,Yes,Yes,No,No,1,0.1071373046963179,0
+12,0,60.65,743.3,One year,No,Yes,No,No,0,0.11410737695282093,0
+9,0,50.85,466.6,Month-to-month,No,No,Yes,No,0,0.3767770338287158,1
+72,0,24.45,1709.1,Two year,No internet service,No internet service,Yes,Yes,0,5.229660505167926e-05,0
+18,1,59.1,1011.05,Month-to-month,Yes,No,Yes,No,0,0.21858856550908431,0
+58,0,109.1,6393.65,Two year,Yes,Yes,Yes,No,0,0.5428076294817377,1
+30,1,101.3,2974.5,Month-to-month,No,Yes,No,Yes,0,0.32395559259437107,1
+56,0,115.85,6567.9,Two year,Yes,Yes,Yes,Yes,0,0.05924079538961703,0
+10,0,94.9,1048.85,Month-to-month,No,No,No,No,1,0.8897168070856092,1
+2,0,35.1,68.75,Month-to-month,No,No,Yes,No,1,0.7118069386064675,1
+18,0,24.65,471.35,Two year,No internet service,No internet service,Yes,Yes,0,0.0033736823121156365,0
+51,0,56.15,2898.95,One year,No,Yes,Yes,Yes,0,0.09487010740464927,0
+60,0,109.45,6572.85,Month-to-month,Yes,Yes,Yes,No,0,0.04640365232606149,0
+24,0,55.15,1319.85,Month-to-month,Yes,Yes,Yes,Yes,0,0.12236157945989744,0
+70,0,115.65,7968.85,One year,Yes,Yes,Yes,No,1,0.1594265561703819,0
+12,0,53.75,648.65,Month-to-month,No,Yes,No,No,0,0.30315847798128476,1
+25,0,61.6,1611.0,One year,Yes,No,Yes,Yes,0,0.08561940644844408,0
+36,0,20.35,695.85,One year,No internet service,No internet service,No,No,0,0.006400297732852071,0
+11,0,90.6,1020.2,Month-to-month,No,No,Yes,Yes,0,0.514542954188269,1
+7,0,89.75,608.8,Month-to-month,No,Yes,Yes,Yes,1,0.7459823385436067,1
+26,1,98.1,2510.7,Month-to-month,No,No,Yes,No,0,0.7945554229129064,1
+41,0,74.25,3089.1,Month-to-month,No,Yes,No,No,0,0.12154417761785129,0
+57,1,55.0,3094.05,Month-to-month,No,No,No,No,0,0.2315913119087074,0
+28,0,90.1,2598.95,One year,No,No,Yes,Yes,1,0.16566077521515624,0
+10,0,64.9,685.55,One year,No,Yes,No,No,0,0.11148475583929315,0
+41,0,56.3,2364.0,One year,No,No,No,No,0,0.23379282459005998,0
+22,0,89.05,1886.25,Month-to-month,Yes,Yes,No,No,0,0.3192794325943021,1
+57,0,112.95,6465.0,Two year,Yes,No,No,No,1,0.08631319031018433,0
+13,0,19.45,270.2,One year,No internet service,No internet service,No,No,0,0.01619233219221462,0
+61,0,100.7,6018.65,One year,Yes,No,Yes,Yes,0,0.05217631619600875,0
+1,0,20.05,20.05,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.5126906770617162,1
+18,0,19.35,309.25,Two year,No internet service,No internet service,Yes,Yes,0,0.003119020091846479,0
+6,0,87.95,522.35,Month-to-month,No,Yes,No,No,0,0.7685678468302254,1
+7,0,59.5,415.95,Month-to-month,No,Yes,No,No,1,0.17622546344972145,0
+9,0,55.3,501.2,Month-to-month,No,No,Yes,Yes,0,0.2896146974268569,1
+1,1,49.25,49.25,Month-to-month,No,Yes,Yes,Yes,1,0.44060011815863515,1
+9,0,80.8,713.1,Month-to-month,No,No,No,No,1,0.6480120864804618,1
+49,0,20.45,900.9,One year,No internet service,No internet service,Yes,No,0,0.006095485471445555,0
+15,0,99.1,1426.4,Month-to-month,Yes,No,No,No,1,0.8445003086139861,1
+30,0,19.55,608.5,One year,No internet service,No internet service,Yes,Yes,0,0.008664148567165375,0
+70,1,75.65,5411.4,Two year,No,No,Yes,No,0,0.10681261205130783,0
+25,0,105.5,2686.05,Month-to-month,Yes,Yes,No,No,0,0.6612363853429211,1
+49,0,35.8,1782.0,One year,Yes,Yes,Yes,Yes,0,0.021484255575476133,0
+18,0,25.15,476.8,Month-to-month,No,No,No,No,0,0.22383144210080258,0
+25,0,19.2,532.1,Month-to-month,No internet service,No internet service,No,No,0,0.004256417643231836,0
+23,0,40.1,857.75,Two year,Yes,Yes,No,Yes,0,0.003726638386349101,0
+67,0,103.15,6895.5,Two year,No,Yes,Yes,Yes,0,0.04326152347730856,0
+35,0,20.5,759.35,Two year,No internet service,No internet service,Yes,Yes,0,0.004710799158408051,0
+1,0,45.85,45.85,Month-to-month,No,No,No,No,1,0.6608742162729865,1
+72,0,114.45,8375.05,Two year,Yes,Yes,Yes,No,0,0.005820104083722062,0
+1,0,20.7,20.7,Month-to-month,No internet service,No internet service,No,No,0,0.3157449457056696,1
+60,1,80.95,4859.1,Month-to-month,Yes,No,Yes,Yes,0,0.0385969027313996,0
+7,0,59.1,369.25,One year,Yes,No,No,No,0,0.06704563920878645,0
+64,0,19.55,1240.15,Two year,No internet service,No internet service,No,No,0,0.005358295411789853,0
+15,0,48.85,736.8,Month-to-month,No,No,No,No,0,0.4222579460583588,1
+2,0,19.85,35.9,One year,No internet service,No internet service,Yes,Yes,1,0.04967038391661629,0
+13,0,78.75,995.35,Month-to-month,Yes,No,No,No,0,0.3360696787733735,1
+26,0,98.35,2515.3,Month-to-month,No,No,No,No,1,0.6951096498645833,1
+52,0,35.45,1958.95,One year,Yes,No,Yes,No,0,0.02606643027757513,0
+1,0,20.2,20.2,Month-to-month,No internet service,No internet service,No,No,1,0.34809880036018787,1
+15,1,89.85,1424.95,Month-to-month,No,No,No,No,1,0.668603658218092,1
+2,0,74.9,147.15,Month-to-month,No,No,No,No,1,0.598818871604057,1
+31,0,91.15,2995.45,Month-to-month,No,No,Yes,Yes,1,0.3128044058570244,1
+26,0,75.5,2018.1,One year,No,No,No,No,0,0.07961636449826345,0
+10,0,29.75,301.9,Month-to-month,Yes,No,No,No,0,0.18147319034405238,0
+1,0,20.05,20.05,Month-to-month,No internet service,No internet service,No,No,0,0.4812228847603296,1
+2,1,79.6,195.05,Month-to-month,No,No,No,No,1,0.7841573187145875,1
+2,0,19.3,28.3,One year,No internet service,No internet service,No,No,1,0.015598560262735886,0
+13,0,48.75,633.4,Month-to-month,No,No,Yes,No,1,0.22878188438068503,0
+33,0,74.75,2453.3,One year,Yes,No,Yes,Yes,0,0.08844221126737983,0
+46,1,91.3,4126.35,One year,No,No,No,No,0,0.15719408600015058,0
+13,0,49.15,649.4,Month-to-month,No,No,No,No,0,0.2753234916359997,1
+37,1,106.75,4056.75,Month-to-month,Yes,No,No,No,1,0.26690516444544815,1
+61,0,19.1,1143.8,One year,No internet service,No internet service,Yes,Yes,0,0.007862424097414094,0
+1,0,20.8,20.8,Month-to-month,No internet service,No internet service,No,No,0,0.4079059405956683,1
+9,0,75.85,647.5,Month-to-month,No,Yes,Yes,Yes,0,0.38106664985259187,1
+3,0,69.6,207.4,Month-to-month,No,No,No,No,0,0.47715812047115563,1
+69,0,19.9,1363.45,Two year,No internet service,No internet service,Yes,No,0,0.0009826868251144795,0
+62,0,20.3,1296.15,Two year,No internet service,No internet service,Yes,Yes,0,0.0010094158100019167,0
+20,0,19.7,419.4,Two year,No internet service,No internet service,No,No,0,0.0014692407656389317,0
+61,0,104.0,6363.45,One year,Yes,No,No,No,0,0.12868761393148373,0
+4,0,23.9,97.5,One year,No internet service,No internet service,No,No,0,0.05097382587506925,0
+63,0,102.6,6296.75,Two year,No,No,Yes,No,0,0.05842506173798707,0
+50,0,35.0,1782.4,Month-to-month,Yes,No,No,No,0,0.09198513512722255,0
+1,0,80.5,80.5,Month-to-month,No,No,No,No,1,0.8434743065555023,1
+70,0,74.1,5222.3,One year,Yes,Yes,Yes,Yes,0,0.07384511057589041,0
+72,0,76.8,5468.45,Two year,No,No,Yes,Yes,0,0.05234632294362858,0
+35,0,60.55,1982.6,Month-to-month,Yes,No,No,No,0,0.15000030230270794,0
+12,0,67.25,832.3,Month-to-month,Yes,Yes,No,No,0,0.20720971473941524,0
+56,0,109.8,6109.65,One year,Yes,No,Yes,No,0,0.35289323765897535,1
+12,0,73.75,871.4,Month-to-month,No,No,No,Yes,1,0.34951482832857234,1
+36,0,55.8,1941.5,One year,No,No,No,No,0,0.06721257913329698,0
+40,0,105.75,4228.55,One year,Yes,No,Yes,No,0,0.42292971526044065,1
+3,0,19.6,59.75,Month-to-month,No internet service,No internet service,No,No,1,0.1080863334024154,0
+40,1,103.75,4188.4,One year,No,Yes,No,No,0,0.38001563550925066,1
+67,0,70.9,4677.1,Two year,Yes,Yes,Yes,No,0,0.09399604027551876,0
+67,0,72.35,4991.5,One year,Yes,Yes,No,No,0,0.021105805181994956,0
+7,0,66.85,458.1,Month-to-month,No,No,No,No,0,0.45146620550240674,1
+3,0,90.4,268.45,Month-to-month,No,No,No,No,0,0.7692519155984726,1
+42,0,100.3,4222.95,Month-to-month,No,Yes,No,No,0,0.7804963511036201,1
+40,0,26.2,1077.5,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.14360585167835158,0
+53,1,94.0,4871.45,One year,No,Yes,Yes,No,0,0.20981010974201472,0
+3,0,19.55,61.05,Month-to-month,No internet service,No internet service,No,No,0,0.10322663864059581,0
+9,1,90.1,816.8,Month-to-month,No,No,No,No,0,0.8225582196152387,1
+72,0,20.1,1326.25,Two year,No internet service,No internet service,Yes,Yes,0,0.00010101405299328275,0
+46,1,85.0,3969.4,Month-to-month,Yes,No,No,No,1,0.31432225091844307,1
+61,0,24.1,1551.6,Two year,No internet service,No internet service,Yes,Yes,0,0.0013525011781417961,0
+54,0,69.95,3871.85,Two year,Yes,Yes,Yes,Yes,0,0.003266987105449921,0
+11,0,41.6,470.6,One year,No,No,No,No,1,0.16014212922656665,0
+29,0,19.55,521.8,Two year,No internet service,No internet service,Yes,No,0,0.0019917921300047245,0
+67,0,111.3,7482.1,One year,Yes,No,Yes,Yes,1,0.020374424174650786,0
+49,0,97.95,4917.9,One year,No,Yes,Yes,Yes,0,0.124543927610768,0
+72,0,100.55,7325.1,Two year,Yes,Yes,Yes,No,0,0.002129797199278838,0
+71,0,87.25,6328.7,Two year,Yes,Yes,Yes,Yes,0,0.0014582337798278095,0
+44,1,74.85,3268.05,One year,No,Yes,No,No,0,0.0950320275254622,0
+41,0,60.3,2511.3,One year,Yes,No,Yes,Yes,0,0.09701865827279622,0
+11,0,58.95,601.6,Month-to-month,No,No,No,No,0,0.19705268528598194,0
+13,0,19.3,279.3,Month-to-month,No internet service,No internet service,No,No,0,0.026978780927181426,0
+55,1,88.8,4805.3,Two year,No,Yes,Yes,No,0,0.036448225947433965,0
+11,0,48.55,501.0,Month-to-month,Yes,No,No,No,1,0.257143121206578,1
+48,0,45.55,2108.35,Month-to-month,No,No,No,Yes,0,0.14379854136209091,0
+31,0,81.7,2548.65,One year,No,Yes,No,No,0,0.0965824663096302,0
+63,0,109.2,7049.75,Two year,Yes,Yes,No,No,0,0.24181785200107506,0
+61,1,65.2,3965.05,One year,No,No,Yes,Yes,0,0.03204410913773961,0
+72,0,24.25,1784.5,Two year,No internet service,No internet service,Yes,Yes,0,3.4778366786668046e-05,0
+53,0,108.25,5935.1,Month-to-month,No,Yes,Yes,Yes,0,0.16839245879017067,0
+7,1,48.2,340.35,Month-to-month,Yes,No,No,No,0,0.460951487628712,1
+28,0,81.05,2227.1,Month-to-month,No,No,Yes,Yes,1,0.25858550141438796,1
+16,0,72.65,1194.3,Month-to-month,No,No,No,No,1,0.30134471458067513,1
+7,0,71.05,472.65,Month-to-month,No,No,No,Yes,0,0.6184950643857182,1
+5,0,64.0,370.25,Month-to-month,No,No,No,No,0,0.15901808702495973,0
+71,0,23.9,1663.5,Two year,No internet service,No internet service,Yes,Yes,0,0.00012115513915199102,0
+7,0,34.5,279.25,Month-to-month,Yes,Yes,Yes,Yes,1,0.19321301339067692,0
+11,1,111.4,1183.05,Month-to-month,No,Yes,No,No,0,0.8716355466305431,1
+52,0,63.9,3334.95,Two year,Yes,Yes,No,No,0,0.004618766519338381,0
+49,0,67.4,3306.85,Two year,Yes,Yes,No,No,0,0.006595070438464785,0
+19,0,18.8,279.2,One year,No internet service,No internet service,No,No,0,0.0023880671923907737,0
+2,0,80.95,171.15,Month-to-month,No,No,No,No,1,0.7025280054726312,1
+52,0,95.65,5088.4,Month-to-month,No,Yes,Yes,No,0,0.21572818570573435,0
+23,0,84.25,1968.1,Month-to-month,No,No,Yes,No,0,0.38507684893633964,1
+8,1,69.7,572.85,Month-to-month,No,No,No,No,0,0.3919001230876185,1
+65,1,103.9,6767.1,One year,No,Yes,Yes,Yes,0,0.07059763751596847,0
+2,0,55.3,108.65,Month-to-month,No,No,No,Yes,0,0.58687023482851,1
+62,0,23.65,1416.75,Two year,No internet service,No internet service,Yes,No,0,0.0018468603103509687,0
+3,0,89.85,244.45,Month-to-month,No,Yes,No,No,0,0.7333322371366681,1
+49,0,93.65,4520.15,One year,No,No,Yes,Yes,0,0.22429409269360664,0
+15,0,69.0,994.8,Month-to-month,No,No,No,Yes,1,0.24276450161550078,0
+41,0,20.25,865.0,One year,No internet service,No internet service,No,Yes,0,0.003926080783513115,0
+46,1,104.45,4863.85,Month-to-month,No,No,No,No,0,0.6342791832582028,1
+56,0,25.95,1444.05,Two year,No internet service,No internet service,No,No,0,0.02005733578221542,0
+48,0,95.4,4445.3,Month-to-month,Yes,Yes,No,No,0,0.12489237683846298,0
+2,0,70.7,129.2,Month-to-month,No,No,No,No,0,0.6182942449807113,1
+72,0,23.75,1679.25,Two year,No internet service,No internet service,Yes,Yes,0,3.9649452905637784e-05,0
+45,0,78.8,3597.5,One year,Yes,No,Yes,No,0,0.06678633986603254,0
+37,0,62.8,2278.75,Two year,Yes,Yes,Yes,Yes,0,0.004918750509522315,0
+61,0,89.2,5500.6,Month-to-month,No,No,No,No,0,0.08200996433101616,0
+60,0,20.6,1093.0,Two year,No internet service,No internet service,No,No,0,0.016427409998616933,0
+2,1,50.15,115.1,Month-to-month,No,No,Yes,No,1,0.4819232934115187,1
+63,0,75.55,4707.85,Two year,Yes,Yes,Yes,Yes,0,0.013748237404906176,0
+4,1,84.6,360.1,Month-to-month,No,No,No,No,1,0.717797230826314,1
+62,0,102.0,6529.25,One year,Yes,Yes,No,No,1,0.03473264858626893,0
+62,0,92.05,5755.8,One year,Yes,No,No,No,0,0.02803983147767177,0
+69,0,97.65,6743.55,Two year,No,Yes,No,No,0,0.013234479903807326,0
+4,0,105.65,443.9,One year,No,Yes,No,No,1,0.3697883724933583,1
+49,0,56.3,2780.6,One year,No,Yes,Yes,No,0,0.08842754947905888,0
+51,0,81.15,4126.2,One year,Yes,Yes,No,No,0,0.06213506584073316,0
+26,0,44.65,1156.55,Month-to-month,Yes,No,No,No,0,0.21202908371187698,0
+9,0,43.75,405.7,Month-to-month,No,No,No,No,0,0.3171874086344542,1
+57,0,94.7,5468.95,One year,No,Yes,No,No,0,0.18633184041556972,0
+37,0,19.5,805.2,Month-to-month,No internet service,No internet service,Yes,No,0,0.04307822118988303,0
+30,0,97.0,3021.3,One year,No,No,No,No,0,0.28065610658920215,1
+70,1,107.9,7475.85,One year,No,Yes,Yes,Yes,0,0.1487442289997078,0
+22,0,89.4,2001.5,Month-to-month,No,No,No,Yes,1,0.47782464920744494,1
+39,0,48.95,1880.85,Month-to-month,Yes,Yes,No,No,1,0.051684212536131605,0
+33,1,80.6,2656.5,Month-to-month,No,No,Yes,No,1,0.4257677527478987,1
+60,0,116.6,7049.5,One year,Yes,Yes,No,No,0,0.0867205650558845,0
+1,0,19.45,19.45,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.4044819018363893,1
+12,0,58.35,740.55,Month-to-month,No,No,Yes,Yes,0,0.23469179135698853,0
+51,0,19.95,1028.75,Two year,No internet service,No internet service,Yes,Yes,0,0.004117696034438061,0
+22,0,80.15,1790.65,Month-to-month,No,No,Yes,Yes,0,0.37797898166586624,1
+1,0,18.8,18.8,One year,No internet service,No internet service,Yes,Yes,0,0.02430503458264587,0
+39,0,100.0,3835.55,One year,No,No,Yes,Yes,0,0.17906412435648614,0
+4,0,93.5,362.2,Month-to-month,No,Yes,No,No,1,0.7175120898007568,1
+39,0,80.45,3201.55,Two year,No,Yes,No,No,1,0.00683720065921201,0
+69,1,84.9,5785.65,Month-to-month,Yes,No,Yes,No,0,0.1156819334160592,0
+8,1,64.4,581.7,Month-to-month,No,Yes,Yes,No,0,0.23144274181782762,0
+68,0,25.05,1629.2,Two year,No internet service,No internet service,Yes,No,0,0.0035418462868273535,0
+2,1,70.75,154.85,Month-to-month,No,No,No,No,1,0.6384206252968665,1
+24,1,39.1,971.3,Month-to-month,Yes,No,Yes,No,1,0.3295481348343741,1
+42,0,50.25,2203.65,Month-to-month,No,No,Yes,No,1,0.22477748617823842,0
+59,0,80.1,4693.2,One year,No,Yes,Yes,No,0,0.027928011713998883,0
+1,0,80.0,80.0,Month-to-month,No,No,Yes,Yes,1,0.9105956182093551,1
+46,0,35.05,1620.25,Month-to-month,Yes,No,Yes,Yes,0,0.2332410045865657,0
+4,0,29.65,118.5,Month-to-month,No,No,No,No,1,0.4073370253111482,1
+11,0,20.45,250.8,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.054414142959519435,0
+59,0,66.4,3958.2,One year,Yes,No,Yes,No,0,0.028872869466660504,0
+53,0,60.6,3297.0,One year,No,No,Yes,Yes,0,0.12255621084170064,0
+3,0,54.2,140.4,Month-to-month,No,No,No,No,0,0.5704384740366987,1
+72,0,25.25,1841.2,Two year,No internet service,No internet service,Yes,No,0,0.0007032084585917685,0
+9,0,18.95,185.6,Month-to-month,No internet service,No internet service,No,No,1,0.008985044075947395,0
+24,0,20.8,469.65,One year,No internet service,No internet service,Yes,Yes,0,0.009243655695707089,0
+45,1,86.1,3861.45,Month-to-month,No,No,Yes,No,0,0.5173265195136835,1
+49,0,40.65,2070.75,Month-to-month,Yes,No,Yes,No,0,0.15370683892795833,0
+61,0,24.4,1417.9,Two year,No internet service,No internet service,Yes,No,0,0.004781221996924793,0
+2,0,70.3,144.0,Month-to-month,No,No,No,No,0,0.5486263744059584,1
+5,0,85.4,425.9,Month-to-month,No,Yes,No,No,1,0.749358164458095,1
+2,0,42.6,72.4,Month-to-month,Yes,No,No,No,1,0.5228569402059331,1
+25,0,81.75,2028.8,Month-to-month,Yes,Yes,No,No,0,0.22062954201244636,0
+60,0,106.15,6411.25,Month-to-month,No,No,Yes,No,0,0.494874387475183,1
+51,0,110.05,5686.4,One year,Yes,Yes,Yes,Yes,0,0.06949984824816491,0
+2,0,56.7,113.55,Month-to-month,Yes,No,Yes,Yes,1,0.3314650206218432,1
+62,1,103.75,6383.35,One year,No,No,Yes,No,1,0.1660289016907513,0
+52,0,81.4,4354.45,One year,Yes,Yes,Yes,No,0,0.026268238554154052,0
+68,0,76.9,5023.0,One year,Yes,No,No,No,0,0.02891001698309622,0
+22,0,84.15,1821.95,Month-to-month,No,No,No,No,0,0.506966473877133,1
+1,1,25.05,25.05,Month-to-month,No,No,Yes,No,1,0.8198553586709517,1
+3,1,41.15,132.2,Month-to-month,No,No,No,No,1,0.5953002226942488,1
+16,1,96.4,1581.2,Month-to-month,No,No,No,No,1,0.5514664357771741,1
+32,1,74.4,2276.95,Month-to-month,No,No,No,No,1,0.5769574233072616,1
+50,0,24.9,1195.25,Two year,No internet service,No internet service,No,No,0,0.015385519498088666,0
+1,0,48.75,48.75,Month-to-month,Yes,No,Yes,Yes,0,0.5740010486952472,1
+6,0,83.9,497.55,Month-to-month,No,No,No,No,1,0.7556752143359949,1
+1,0,50.75,50.75,Month-to-month,No,No,No,No,1,0.6316701082547379,1
+29,0,20.2,558.8,Two year,No internet service,No internet service,Yes,Yes,0,0.003020151992012171,0
+1,0,19.3,19.3,Month-to-month,No internet service,No internet service,No,No,1,0.33526773396374837,1
+58,0,95.3,5817.7,Month-to-month,No,Yes,No,No,0,0.16811052166820944,0
+35,1,76.05,2747.2,Month-to-month,No,Yes,Yes,Yes,0,0.13514736508740263,0
+43,0,19.55,876.15,Two year,No internet service,No internet service,No,No,0,0.0024725652839432256,0
+41,0,50.05,2029.05,One year,No,Yes,No,No,0,0.06215521816372651,0
+47,0,19.3,890.5,Two year,No internet service,No internet service,Yes,Yes,0,0.0007229366889130925,0
+33,0,100.0,3320.6,Month-to-month,No,No,No,No,0,0.6368401727888693,1
+67,0,20.5,1430.95,Two year,No internet service,No internet service,No,No,0,0.00044502736123786093,0
+72,0,19.4,1496.45,Two year,No internet service,No internet service,Yes,No,0,0.00045559187765415,0
+50,0,54.9,2614.1,One year,No,No,Yes,Yes,0,0.18945370370359446,0
+49,1,49.8,2398.4,Two year,No,No,Yes,No,0,0.0943794991941844,0
+4,0,74.35,265.35,Month-to-month,No,No,No,No,1,0.6337526983832392,1
+61,0,94.15,5731.85,Month-to-month,No,Yes,Yes,No,0,0.08615115199519172,0
+7,0,20.65,150.0,One year,No internet service,No internet service,Yes,Yes,0,0.02673547169034839,0
+14,1,90.45,1266.1,Month-to-month,No,No,No,No,1,0.5901793214621214,1
+26,0,73.05,1959.5,Month-to-month,No,Yes,Yes,No,0,0.07337336579591039,0
+35,1,70.55,2419.0,Month-to-month,No,No,No,No,0,0.24967261325725132,0
+54,1,99.1,5437.1,One year,No,Yes,Yes,No,0,0.18393107390027708,0
+8,0,95.65,778.1,Month-to-month,No,No,No,No,1,0.6971351670356545,1
+1,0,71.65,71.65,Month-to-month,No,No,No,Yes,1,0.7176588591632507,1
+67,0,100.25,6689.0,One year,Yes,Yes,Yes,Yes,0,0.1535300433288286,0
+24,0,19.75,498.1,Two year,No internet service,No internet service,No,Yes,0,0.0035887175915559444,0
+64,0,24.9,1595.5,One year,No internet service,No internet service,Yes,Yes,0,0.007816544660840639,0
+34,1,79.6,2718.3,Month-to-month,No,No,Yes,Yes,1,0.4136277691522656,1
+8,0,19.9,153.95,One year,No internet service,No internet service,Yes,Yes,0,0.05066372555801047,0
+6,0,20.2,123.65,Month-to-month,No internet service,No internet service,No,No,0,0.1162097920713343,0
+13,0,99.0,1301.7,Month-to-month,No,Yes,No,No,1,0.7274065318754083,1
+62,0,24.25,1424.6,Two year,No internet service,No internet service,Yes,Yes,0,0.0009980364579821263,0
+34,0,100.05,3480.0,Month-to-month,No,No,Yes,No,1,0.6746430949121538,1
+9,0,99.3,918.75,Month-to-month,No,No,No,No,0,0.9226977239898269,1
+22,0,20.3,467.15,One year,No internet service,No internet service,No,No,0,0.0075876911255514535,0
+40,0,55.25,2139.2,Month-to-month,Yes,No,No,Yes,1,0.28830393184068237,1
+35,1,100.5,3653.35,Month-to-month,Yes,Yes,Yes,No,1,0.2759406549752724,1
+7,0,23.5,173.0,Month-to-month,No internet service,No internet service,No,No,0,0.15983475732773597,0
+32,1,19.8,587.7,One year,No internet service,No internet service,No,No,0,0.008074970135291145,0
+61,0,19.75,1124.2,Two year,No internet service,No internet service,No,Yes,0,0.07697930854744983,0
+2,0,20.75,44.2,Month-to-month,No internet service,No internet service,No,No,0,0.07726409072078655,0
+56,0,103.2,5744.35,Two year,No,Yes,Yes,No,0,0.03059182996687171,0
+65,1,106.25,6979.8,One year,No,No,Yes,No,1,0.23040272142829843,0
+28,0,49.9,1410.25,Month-to-month,No,No,Yes,Yes,0,0.11277677934290034,0
+18,0,69.5,1199.4,Month-to-month,Yes,No,No,No,0,0.17047449248177507,0
+71,0,90.55,6239.05,Two year,Yes,Yes,Yes,Yes,0,0.0034644554082671063,0
+72,0,88.6,6201.95,Two year,No,Yes,No,No,0,0.0018263450090938327,0
+1,1,76.45,76.45,Month-to-month,No,No,No,No,1,0.9493320879068238,1
+1,0,19.75,19.75,Month-to-month,No internet service,No internet service,No,No,1,0.3141855172625232,1
+34,0,20.35,673.2,Month-to-month,No internet service,No internet service,No,No,0,0.029834566022583886,0
+8,0,87.05,762.1,Month-to-month,No,No,No,No,1,0.6641435988245917,1
+47,0,106.4,5127.95,Month-to-month,No,No,No,No,1,0.6781041194083895,1
+72,0,24.05,1709.15,Two year,No internet service,No internet service,Yes,Yes,0,3.9649452905637784e-05,0
+52,0,25.05,1270.25,Two year,No internet service,No internet service,Yes,Yes,0,0.004720381113502385,0
+3,0,19.85,64.55,Month-to-month,No internet service,No internet service,No,No,1,0.2301399145889617,0
+60,0,37.7,2288.7,Two year,Yes,Yes,Yes,No,0,0.03961946847033372,0
+3,0,96.6,291.9,Month-to-month,No,No,No,No,1,0.691471741233585,1
+19,0,86.0,1532.45,Month-to-month,No,No,No,No,1,0.553911144572003,1
+1,0,69.9,69.9,Month-to-month,No,No,No,No,0,0.8827485844082659,1
+6,0,105.3,545.2,Month-to-month,No,No,Yes,No,1,0.7949430782733601,1
+49,0,59.6,2970.3,Month-to-month,Yes,Yes,Yes,Yes,0,0.07007280399118974,0
+22,1,90.5,1910.6,Month-to-month,No,Yes,No,No,1,0.41504251655926433,1
+42,0,19.05,761.85,One year,No internet service,No internet service,Yes,Yes,0,0.0006404434345989709,0
+46,1,98.85,4564.9,Month-to-month,No,No,Yes,No,0,0.5974294954731645,1
+68,0,39.9,2796.35,Month-to-month,No,No,No,No,0,0.10350730355826614,0
+2,0,20.5,38.25,One year,No internet service,No internet service,No,Yes,0,0.024029197669916087,0
+0,0,20.25,0.0,Two year,No internet service,No internet service,No,Yes,0,0.002467624729728885,0
+35,0,72.25,2568.55,Month-to-month,Yes,Yes,Yes,Yes,1,0.08448541684634021,0
+2,0,19.5,27.55,Month-to-month,No internet service,No internet service,No,No,0,0.14417311752778172,0
+68,0,62.65,4375.8,Two year,Yes,Yes,Yes,Yes,0,0.0040855650850242795,0
+16,0,75.4,1189.4,Month-to-month,No,No,Yes,No,0,0.33839016992257565,1
+72,0,110.9,8240.85,Two year,Yes,Yes,Yes,No,0,0.001348162754092699,0
+37,0,94.3,3460.95,Two year,No,Yes,Yes,No,0,0.01859763164356082,0
+53,0,25.55,1336.1,Two year,No internet service,No internet service,Yes,Yes,0,0.028217111543927587,0
+40,0,83.85,3532.25,Month-to-month,No,No,No,No,0,0.3645360754873291,1
+46,0,94.15,4408.45,One year,No,No,No,No,0,0.1757157952821486,0
+3,0,100.95,329.95,Month-to-month,No,No,No,No,1,0.7577626700170529,1
+1,0,75.3,75.3,Month-to-month,No,No,No,No,1,0.7940609426997627,1
+7,0,19.25,112.3,Month-to-month,No internet service,No internet service,No,No,1,0.016521762689181065,0
+6,0,30.5,208.7,Month-to-month,No,No,No,No,1,0.4347394566667812,1
+46,0,89.15,4245.55,Month-to-month,Yes,No,No,No,0,0.20932634893991892,0
+54,0,70.15,3715.65,One year,No,No,Yes,No,1,0.07333548674714833,0
+15,1,79.4,1156.1,Month-to-month,No,No,No,No,1,0.7173877852637823,1
+3,0,85.3,264.8,Month-to-month,No,No,No,No,1,0.7337714105206955,1
+70,0,20.05,1360.25,Two year,No internet service,No internet service,Yes,Yes,0,0.0005527931571691193,0
+39,0,100.55,3895.35,Two year,No,Yes,No,Yes,0,0.006845200895202208,0
+2,0,20.0,38.0,Month-to-month,No internet service,No internet service,Yes,No,0,0.0832752225343532,0
+18,0,75.6,1395.05,Month-to-month,No,No,No,No,0,0.2449971059786325,0
+72,1,25.1,1789.9,Two year,No internet service,No internet service,No,No,0,0.0008930742383621718,0
+47,0,55.3,2654.05,Month-to-month,Yes,No,No,Yes,0,0.2037614227538615,0
+22,0,19.9,400.3,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.05067950771568812,0
+71,0,89.9,6457.15,Two year,Yes,Yes,Yes,Yes,0,0.0022903541051355154,0
+8,0,74.85,572.45,Month-to-month,No,No,No,No,0,0.49531012179731193,1
+71,0,19.9,1389.35,Two year,No internet service,No internet service,Yes,Yes,0,0.00013850918979382374,0
+53,0,94.45,5042.75,One year,No,Yes,No,No,0,0.18883560190935245,0
+37,1,72.25,2575.45,Month-to-month,No,No,Yes,No,0,0.4309476682347736,1
+64,0,70.15,4480.7,One year,No,Yes,Yes,No,0,0.03374651696771341,0
+5,0,48.65,235.2,Month-to-month,No,Yes,No,Yes,0,0.46096548431596895,1
+60,0,104.7,6333.8,Two year,No,No,No,No,0,0.15623587873760347,0
+2,0,50.3,92.75,Month-to-month,No,No,No,No,0,0.502982151036245,1
+25,0,54.2,1423.15,One year,No,Yes,No,No,0,0.16373290017535821,0
+6,0,19.7,113.5,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.08568505650429697,0
+60,0,110.6,6586.85,Two year,Yes,Yes,Yes,Yes,0,0.03859059330794886,0
+30,0,100.2,2983.8,Month-to-month,No,No,No,No,1,0.4670945345642661,1
+67,0,49.35,3321.35,One year,Yes,Yes,No,No,0,0.02329401905086092,0
+53,0,24.05,1301.9,One year,No internet service,No internet service,No,No,0,0.08519569905223397,0
+10,0,55.2,528.35,Month-to-month,No,Yes,Yes,Yes,1,0.2967467217631751,1
+1,0,52.2,52.2,Month-to-month,No,Yes,No,No,1,0.39831494616621915,1
+55,0,54.55,2978.3,Month-to-month,No,Yes,Yes,No,1,0.04922740033468892,0
+70,0,84.7,5991.05,Two year,Yes,No,No,No,0,0.004971496634839654,0
+34,0,50.2,1815.3,Month-to-month,No,Yes,Yes,No,0,0.032286953975002065,0
+68,0,110.25,7279.35,Two year,Yes,Yes,No,No,0,0.13493653343365955,0
+59,0,109.15,6557.75,One year,Yes,No,Yes,No,0,0.4084519155433355,1
+9,0,74.85,708.2,Month-to-month,Yes,No,No,No,0,0.41821001009507003,1
+6,0,80.5,463.05,Month-to-month,No,No,No,No,1,0.7728952293249524,1
+50,0,103.95,5231.3,One year,Yes,No,Yes,No,0,0.24100473082957236,0
+72,1,92.45,6440.25,Two year,Yes,Yes,Yes,Yes,1,0.0015694602264791878,0
+41,1,53.95,2215.4,Month-to-month,No,No,Yes,No,0,0.41773744572045524,1
+4,0,50.8,202.3,Month-to-month,No,Yes,No,No,0,0.3757856299720705,1
+47,0,40.3,1794.8,One year,Yes,Yes,Yes,Yes,0,0.023011479986382786,0
+62,0,94.95,5791.85,One year,Yes,No,Yes,Yes,0,0.053389435478380085,0
+18,0,20.45,357.0,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.05536471545165413,0
+3,0,75.85,256.6,Month-to-month,No,No,Yes,No,1,0.7936550077307026,1
+65,0,25.1,1725.0,Two year,No internet service,No internet service,No,No,0,0.006634249355871284,0
+59,0,85.55,5084.65,One year,No,No,Yes,No,1,0.054489090255059845,0
+60,0,70.15,4224.7,One year,No,Yes,No,No,0,0.04605141212802145,0
+10,0,20.55,187.35,Month-to-month,No internet service,No internet service,No,No,0,0.10720125407280216,0
+7,0,38.55,280.0,Two year,Yes,No,Yes,Yes,0,0.0033035637602164235,0
+28,0,91.0,2626.15,Month-to-month,No,Yes,No,No,0,0.22113929648258127,0
+29,1,79.3,2414.55,Month-to-month,No,Yes,Yes,No,0,0.35283005181645755,1
+0,0,19.7,0.0,One year,No internet service,No internet service,Yes,Yes,0,0.057852369771499094,0
+37,0,64.65,2347.85,One year,Yes,No,No,No,0,0.1028302914462912,0
+45,0,24.65,1138.8,Two year,No internet service,No internet service,Yes,Yes,0,0.012900589966545667,0
+61,0,79.8,4914.8,One year,No,No,Yes,No,0,0.029261094318609737,0
+64,0,19.45,1208.6,Two year,No internet service,No internet service,Yes,No,0,0.007554501052513325,0
+63,0,91.35,5764.7,One year,No,No,Yes,Yes,0,0.09631309278035546,0
+37,1,76.5,2868.15,Month-to-month,No,No,Yes,No,1,0.46583980289992194,1
+72,1,24.3,1778.7,Two year,No internet service,No internet service,Yes,No,0,0.00011846315794574366,0
+66,0,89.9,5958.85,Two year,Yes,Yes,Yes,Yes,0,0.012108851566378247,0
+1,0,95.65,95.65,Month-to-month,No,No,No,No,1,0.8544842267698899,1
+9,0,79.75,769.1,Month-to-month,No,No,Yes,No,0,0.671264554431404,1
+1,0,25.35,25.35,Month-to-month,No,No,No,No,0,0.6101202652272418,1
+4,1,99.8,442.85,Month-to-month,No,No,No,No,1,0.9328978943287096,1
+38,1,74.95,2869.85,Month-to-month,No,No,Yes,No,1,0.4418642840650139,1
+44,0,61.9,2924.05,Month-to-month,No,Yes,Yes,Yes,0,0.0903158494891899,0
+22,0,54.7,1178.75,Month-to-month,No,No,Yes,No,0,0.42862520161693035,1
+53,0,106.95,5785.5,One year,Yes,No,No,No,1,0.21365170919784107,0
+23,1,90.45,2117.25,Month-to-month,No,No,Yes,No,0,0.4593436102356771,1
+20,0,18.9,347.65,Month-to-month,No internet service,No internet service,No,No,0,0.00776286202035543,0
+51,0,24.75,1234.6,Two year,No internet service,No internet service,No,No,0,0.01895211098886312,0
+62,0,20.65,1218.45,Two year,No internet service,No internet service,Yes,Yes,0,0.0014348370867122509,0
+7,0,18.95,130.55,Month-to-month,No internet service,No internet service,No,No,0,0.01135358979896933,0
+17,0,83.55,1329.15,Month-to-month,No,No,No,No,0,0.4553742012683372,1
+41,0,70.2,2894.55,One year,Yes,No,No,Yes,0,0.08967874447317221,0
+7,0,94.05,633.45,One year,No,No,No,No,0,0.41227514062105636,1
+1,0,50.05,50.05,Month-to-month,No,No,No,Yes,0,0.49448439502827296,1
+64,0,58.35,3756.45,One year,No,Yes,Yes,No,0,0.016676621713406555,0
+3,0,75.5,220.6,Month-to-month,No,No,No,No,1,0.6255180220034269,1
+50,1,71.05,3444.85,Month-to-month,No,No,Yes,No,1,0.281066632793968,1
+18,0,56.8,1074.65,Month-to-month,No,No,Yes,No,0,0.2720282312533811,1
+13,0,55.95,734.35,Month-to-month,No,No,Yes,Yes,1,0.319667445305898,1
+69,0,80.65,5542.55,Two year,Yes,Yes,Yes,Yes,0,0.007675335086541895,0
+1,0,79.15,79.15,Month-to-month,No,No,No,No,0,0.9523332361071473,1
+4,0,90.65,367.95,Month-to-month,Yes,No,No,No,0,0.4543572709042908,1
+1,0,53.5,53.5,Month-to-month,No,No,No,No,1,0.6316701082547379,1
+25,0,53.65,1355.45,One year,No,No,Yes,Yes,0,0.13368844887755066,0
+18,0,55.95,1082.8,Month-to-month,No,No,Yes,Yes,0,0.45378852746430176,1
+48,0,23.55,1173.35,Two year,No internet service,No internet service,Yes,Yes,0,0.003905003321589975,0
+26,0,20.65,595.5,One year,No internet service,No internet service,No,No,0,0.00701744965182458,0
+1,0,69.1,69.1,Month-to-month,No,No,No,No,1,0.9171372209671531,1
+4,0,57.2,223.75,Month-to-month,Yes,No,No,Yes,0,0.1816164786131009,0
+1,0,20.3,20.3,Month-to-month,No internet service,No internet service,No,No,0,0.28926131136755606,1
+11,0,74.35,834.2,Month-to-month,No,No,Yes,Yes,1,0.3625151518089275,1
+4,0,61.45,229.55,Month-to-month,No,Yes,Yes,Yes,1,0.1435415054600018,0
+8,1,19.65,164.3,Month-to-month,No internet service,No internet service,No,No,1,0.15278447165696799,0
+6,0,90.75,512.25,Month-to-month,No,No,Yes,No,0,0.8827627942678818,1
+72,0,92.0,6632.75,Two year,Yes,Yes,No,No,0,0.0003561729342845458,0
+27,0,52.85,1498.65,Two year,Yes,No,No,No,0,0.008561501630650264,0
+1,1,71.0,71.0,Month-to-month,No,No,No,Yes,1,0.784527171754025,1
+17,0,20.15,353.65,One year,No internet service,No internet service,No,No,0,0.026386479344529482,0
+66,0,68.75,4447.55,Two year,Yes,Yes,No,No,0,0.0069294097183982125,0
+53,0,19.5,1050.5,Two year,No internet service,No internet service,No,No,0,0.12961679556042083,0
+44,0,84.8,3626.35,Month-to-month,Yes,No,Yes,No,0,0.24416133969707257,0
+52,0,20.85,1071.6,One year,No internet service,No internet service,Yes,Yes,0,0.008883402599176044,0
+70,1,90.05,6333.4,Two year,Yes,Yes,Yes,No,0,0.013202067825399701,0
+1,0,25.75,25.75,Month-to-month,No internet service,No internet service,No,No,0,0.3028784357736756,1
+61,0,94.1,5638.3,Two year,No,Yes,Yes,No,1,0.0411618247706142,0
+19,0,100.95,1875.55,One year,No,Yes,Yes,Yes,1,0.2624748632512737,1
+11,0,20.6,233.9,One year,No internet service,No internet service,Yes,Yes,0,0.029965402140915604,0
+26,0,85.75,2146.5,Month-to-month,No,No,No,No,0,0.4469598267236385,1
+60,0,19.85,1128.1,Two year,No internet service,No internet service,No,No,0,0.012884425050191908,0
+1,0,84.85,84.85,Month-to-month,No,No,No,No,1,0.8946251633742048,1
+26,0,92.4,2349.8,Month-to-month,Yes,No,No,No,0,0.5288678698641933,1
+24,1,80.5,2088.45,Month-to-month,No,No,No,No,0,0.42051022922051007,1
+22,0,100.05,2090.25,One year,No,No,Yes,Yes,0,0.5595477054284604,1
+51,0,98.85,4947.55,One year,No,No,Yes,No,0,0.1171714927816731,0
+61,1,85.55,5251.75,One year,No,Yes,Yes,No,0,0.02639625700119785,0
+44,0,54.3,2390.45,Two year,No,No,Yes,No,0,0.18222821485733795,0
+0,0,80.85,0.0,Two year,Yes,No,Yes,Yes,0,0.004760110622150163,0
+5,0,75.65,399.45,Month-to-month,No,Yes,No,No,0,0.34652481148978187,1
+1,0,78.8,78.8,Month-to-month,No,No,Yes,No,1,0.942255687685057,1
+26,0,61.55,1581.95,One year,Yes,No,No,No,0,0.034534293309944716,0
+15,0,84.35,1302.65,Month-to-month,Yes,No,No,No,0,0.2542042555585452,1
+4,0,80.35,307.4,Month-to-month,No,No,Yes,No,1,0.7186992534797573,1
+12,0,84.6,959.9,Month-to-month,Yes,No,Yes,No,0,0.38528958203220465,1
+1,0,49.9,49.9,Month-to-month,No,Yes,No,Yes,1,0.24301797639592815,0
+22,0,57.95,1271.8,Month-to-month,Yes,Yes,Yes,Yes,0,0.23036131014089853,0
+49,0,49.65,2409.9,Two year,No,No,Yes,No,0,0.0727877525671131,0
+13,0,19.75,265.75,Two year,No internet service,No internet service,No,No,0,0.0033530023125958003,0
+66,0,90.55,6130.95,One year,No,Yes,Yes,No,0,0.12325735128958812,0
+62,0,39.0,2337.45,Two year,No,Yes,Yes,No,0,0.10753189689443979,0
+66,0,63.3,4189.7,Two year,No,No,Yes,Yes,0,0.008576205987801035,0
+3,0,35.2,108.95,Month-to-month,No,No,No,No,1,0.6292537244206536,1
+63,0,68.8,4111.35,One year,Yes,Yes,No,No,0,0.006578796474258166,0
+15,0,19.35,278.85,Two year,No internet service,No internet service,Yes,Yes,0,0.0026009013330266324,0
+43,0,94.1,4107.3,Month-to-month,Yes,No,Yes,No,0,0.4167513889142884,1
+65,1,109.05,7108.2,Two year,Yes,Yes,No,No,0,0.20794369637085178,0
+2,0,85.7,169.8,Month-to-month,No,No,No,No,1,0.8430188098614685,1
+14,0,50.1,709.5,Month-to-month,Yes,No,No,No,0,0.2894539400879795,1
+68,0,109.05,7508.55,Two year,Yes,Yes,Yes,Yes,0,0.3193976814898765,1
+20,0,19.6,356.15,Month-to-month,No internet service,No internet service,No,No,0,0.11865425887994346,0
+57,0,65.2,3687.85,Month-to-month,Yes,Yes,Yes,Yes,0,0.02277620818164096,0
+72,0,19.8,1468.75,Two year,No internet service,No internet service,No,No,0,0.00016179237798601059,0
+6,0,84.4,556.35,Month-to-month,No,No,No,No,1,0.7251524634651303,1
+53,0,73.9,3958.25,Two year,No,Yes,No,No,0,0.007154347398884779,0
+57,0,70.1,3913.3,One year,Yes,No,Yes,Yes,1,0.029437623719629127,0
+1,0,20.1,20.1,Month-to-month,No internet service,No internet service,No,No,1,0.526365756196622,1
+15,0,49.0,749.25,Month-to-month,No,No,No,No,0,0.4222579460583588,1
+40,1,79.2,3233.85,Month-to-month,Yes,No,No,No,1,0.4442211509575063,1
+71,0,53.95,3888.65,Two year,Yes,Yes,No,No,0,0.018143879499580365,0
+13,1,45.3,528.45,Month-to-month,No,No,Yes,No,0,0.28444962908193144,1
+72,0,91.15,6637.9,Two year,Yes,Yes,Yes,No,0,0.0006458074299931383,0
+52,0,95.7,4976.15,One year,No,No,Yes,Yes,0,0.18678867097052584,0
+63,0,81.15,5224.5,One year,Yes,No,Yes,No,0,0.016883726138605865,0
+29,0,19.1,529.5,One year,No internet service,No internet service,No,No,0,0.0007792208332528767,0
+29,0,100.55,2878.75,Month-to-month,No,No,No,No,0,0.5328473600710871,1
+3,0,20.75,67.1,Month-to-month,No internet service,No internet service,No,No,0,0.14898924349445558,0
+19,0,20.6,414.95,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.06729341515517719,0
+61,0,99.9,6241.35,One year,No,No,Yes,Yes,0,0.42712411908533754,1
+10,0,54.25,583.0,Month-to-month,No,Yes,No,No,0,0.3138510822679926,1
+67,0,109.7,7344.45,One year,No,Yes,Yes,No,0,0.3494484742678389,1
+42,0,19.55,839.4,One year,No internet service,No internet service,No,No,0,0.003320747523399976,0
+1,0,75.7,75.7,Month-to-month,No,No,No,No,1,0.9033866878201423,1
+5,0,84.0,424.75,Month-to-month,No,No,No,No,0,0.7282383293572684,1
+20,0,19.5,403.15,One year,No internet service,No internet service,No,No,0,0.010769144359919727,0
+1,1,69.5,69.5,Month-to-month,No,No,No,No,1,0.9460507812392357,1
+6,0,78.95,494.95,Month-to-month,Yes,No,No,No,0,0.3270144899523914,1
+34,0,106.35,3549.25,Month-to-month,No,No,No,No,1,0.5067434533059221,1
+21,0,19.6,390.4,Two year,No internet service,No internet service,No,No,0,0.00113053447003276,0
+46,0,108.65,4903.2,Two year,No,Yes,No,No,0,0.24786494851590152,0
+34,0,97.7,3410.0,Month-to-month,No,No,Yes,Yes,0,0.6393175211774936,1
+29,0,45.0,1242.45,Month-to-month,Yes,Yes,No,Yes,0,0.03384707496121614,0
+27,0,80.65,2209.75,One year,Yes,No,Yes,Yes,0,0.04010574640971555,0
+72,0,89.8,6510.45,Two year,Yes,Yes,Yes,Yes,0,0.00047549816689689326,0
+42,0,54.55,2455.05,Month-to-month,Yes,No,No,No,0,0.20804688541606786,0
+27,1,78.05,2135.5,Month-to-month,No,No,No,No,1,0.480967567135337,1
+66,0,66.1,4428.45,Two year,Yes,No,Yes,No,0,0.010396568489449426,0
+2,0,75.55,166.3,Month-to-month,No,No,No,No,1,0.6255180220034269,1
+32,0,96.2,3183.4,Month-to-month,No,Yes,No,No,1,0.2387914881909046,0
+14,1,74.95,1036.75,Month-to-month,No,No,No,No,1,0.5245078864496475,1
+19,0,89.95,1682.4,Month-to-month,No,Yes,No,No,0,0.42708512875649074,1
+48,0,64.4,3035.35,One year,Yes,No,No,Yes,0,0.0752873475562965,0
+4,0,73.9,280.85,Month-to-month,No,No,No,No,1,0.6337526983832392,1
+57,1,89.85,4925.35,Month-to-month,No,No,Yes,No,0,0.11312269761247255,0
+58,0,75.2,4300.8,One year,No,Yes,Yes,Yes,0,0.025682013314993247,0
+56,1,68.45,4014.0,One year,Yes,Yes,Yes,No,0,0.013657522305023578,0
+69,0,19.75,1375.4,Two year,No internet service,No internet service,Yes,Yes,0,0.00365276222480097,0
+10,0,53.7,521.0,Two year,Yes,Yes,Yes,Yes,0,0.0033247639403495596,0
+3,0,80.0,241.3,Month-to-month,No,Yes,Yes,Yes,0,0.7154828885682536,1
+35,0,26.2,954.9,One year,No internet service,No internet service,No,No,0,0.03484299497541363,0
+11,0,19.25,180.3,Month-to-month,No internet service,No internet service,Yes,Yes,1,0.006550101251806272,0
+56,0,100.55,5514.95,One year,Yes,No,Yes,No,0,0.19662304192771346,0
+51,0,24.95,1222.25,Two year,No internet service,No internet service,Yes,Yes,0,0.0073101082721547155,0
+36,1,90.85,3186.7,Month-to-month,Yes,No,No,No,1,0.18536778549219904,0
+5,0,20.45,106.9,Two year,No internet service,No internet service,No,Yes,0,0.000951520529916405,0
+1,0,20.4,20.4,One year,No internet service,No internet service,Yes,Yes,0,0.041222169784714845,0
+7,1,74.4,527.9,Month-to-month,No,No,Yes,No,1,0.6834038224572256,1
+69,0,53.65,3804.4,One year,Yes,No,Yes,No,0,0.015841962362436433,0
+22,0,67.5,1544.05,One year,Yes,Yes,Yes,Yes,1,0.10556671696343134,0
+63,0,24.2,1618.2,Two year,No internet service,No internet service,No,No,0,0.0008269710858115803,0
+55,0,75.75,4264.25,One year,Yes,Yes,Yes,Yes,0,0.03930799527320012,0
+3,0,57.55,161.45,Month-to-month,No,No,No,No,0,0.33858703344160423,1
+67,0,81.35,5398.6,Two year,Yes,No,Yes,Yes,0,0.050945507990206876,0
+3,0,25.25,58.9,Month-to-month,No,No,No,No,1,0.6236448582492923,1
+1,0,19.75,19.75,Month-to-month,No internet service,No internet service,No,No,0,0.3141855172625232,1
+16,0,89.05,1448.6,Month-to-month,No,Yes,No,No,1,0.6282529285075568,1
+62,0,104.05,6590.5,Two year,No,Yes,No,Yes,0,0.057013056394610254,0
+8,0,65.5,573.15,Month-to-month,Yes,No,No,No,0,0.13885703566697033,0
+9,0,20.1,190.25,One year,No internet service,No internet service,No,Yes,0,0.036015826092126724,0
+6,0,19.5,146.3,Month-to-month,No internet service,No internet service,Yes,No,1,0.13824825554351025,0
+28,0,59.0,1654.45,One year,Yes,No,No,No,0,0.02975820204010299,0
+26,0,19.4,525.55,One year,No internet service,No internet service,No,No,0,0.007465251564711546,0
+38,0,101.15,3956.7,Month-to-month,No,No,Yes,Yes,0,0.35531812622486586,1
+18,0,50.3,913.3,Month-to-month,No,No,No,No,0,0.33733993625452335,1
+3,0,31.0,95.05,Month-to-month,No,Yes,Yes,Yes,1,0.26831864190487104,1
+3,0,25.0,78.25,Month-to-month,No,No,Yes,No,0,0.5391022262484069,1
+70,0,72.95,5265.55,Two year,No,Yes,Yes,No,0,0.08147391556295894,0
+67,0,69.35,4653.25,One year,Yes,Yes,Yes,Yes,0,0.020821360705887033,0
+71,0,24.35,1654.6,Two year,No internet service,No internet service,No,Yes,0,0.00012388224821108056,0
+16,0,69.1,1083.7,Month-to-month,Yes,No,No,Yes,0,0.2713567593763475,1
+10,0,65.5,616.9,Month-to-month,No,Yes,Yes,Yes,0,0.16753157598810622,0
+1,0,90.85,90.85,Month-to-month,No,No,No,No,1,0.8857919940840232,1
+12,0,56.3,628.65,Month-to-month,No,No,Yes,Yes,0,0.17605638224805886,0
+5,0,53.85,259.8,Month-to-month,Yes,Yes,No,No,1,0.2710210838297237,1
+40,1,99.2,4062.2,One year,No,Yes,Yes,No,1,0.2439740839927517,0
+21,1,64.95,1339.8,Month-to-month,Yes,No,Yes,No,0,0.27555525045669477,1
+9,0,68.25,576.95,Month-to-month,Yes,Yes,No,No,0,0.15730966602194174,0
+7,0,50.3,355.1,Month-to-month,Yes,No,Yes,No,0,0.23623772980744176,0
+38,0,20.05,678.2,One year,No internet service,No internet service,No,No,0,0.0066323162312374485,0
+1,0,50.5,50.5,Month-to-month,No,No,No,No,1,0.6266747634459625,1
+7,0,74.9,490.55,Month-to-month,No,No,No,No,0,0.5752861934249415,1
+2,0,70.95,137.95,Month-to-month,No,No,No,No,1,0.6459037534771892,1
+56,0,19.55,1080.55,Two year,No internet service,No internet service,No,No,0,0.1161550448338747,0
+6,0,50.35,314.55,Month-to-month,No,No,Yes,No,0,0.41469673113572425,1
+63,0,58.55,3503.5,One year,No,No,No,No,0,0.06756255355872104,0
+64,0,110.5,7069.25,Two year,No,Yes,No,No,0,0.12367390255888462,0
+29,0,45.9,1332.4,Month-to-month,No,No,Yes,No,0,0.09539322902520427,0
+32,0,85.65,2664.3,Month-to-month,No,No,No,No,0,0.4693769662872445,1
+2,1,84.05,186.05,Month-to-month,No,No,No,No,0,0.773416402217716,1
+60,0,94.4,5610.25,One year,No,No,Yes,No,1,0.16911780904936594,0
+22,0,65.05,1427.55,Month-to-month,Yes,No,No,No,0,0.3444986549629861,1
+11,0,35.65,425.1,Month-to-month,No,Yes,No,No,0,0.22903422169331372,0
+57,1,90.65,5199.8,One year,No,No,Yes,No,0,0.11880087141087879,0
+1,0,44.15,44.15,Month-to-month,No,No,No,No,1,0.4669467688086326,1
+62,0,19.2,1123.65,Two year,No internet service,No internet service,No,No,0,0.004062672153320565,0
+47,0,98.75,4533.7,Month-to-month,Yes,No,Yes,No,1,0.3376079673947714,1
+61,0,88.1,5526.75,Two year,Yes,Yes,Yes,Yes,0,0.0026821485733538263,0
+3,0,70.15,194.2,Month-to-month,No,No,No,No,0,0.6138128887465046,1
+64,0,81.05,5135.35,Month-to-month,Yes,No,Yes,Yes,0,0.05584984458912353,0
+6,0,94.05,518.75,Month-to-month,No,No,Yes,Yes,0,0.8945431765715659,1
+56,0,20.05,1090.1,Two year,No internet service,No internet service,Yes,Yes,0,0.006094903582896197,0
+27,0,49.85,1336.15,Month-to-month,No,No,Yes,Yes,0,0.08120597782354086,0
+46,0,45.55,2062.15,Month-to-month,Yes,No,Yes,No,0,0.07677349772356369,0
+1,1,45.1,45.1,Month-to-month,No,No,No,No,1,0.7560368106239383,1
+11,0,20.4,231.45,Two year,No internet service,No internet service,No,No,0,0.0010634263191900235,0
+32,0,98.85,3145.9,Month-to-month,No,No,Yes,No,0,0.483102968928702,1
+4,0,77.85,299.2,Month-to-month,No,No,No,No,1,0.7643562323216676,1
+24,0,55.65,1400.55,Month-to-month,Yes,No,No,No,1,0.12942139052009313,0
+35,0,108.95,4025.5,Two year,Yes,Yes,No,No,0,0.0340489046446457,0
+46,0,105.2,4822.85,One year,Yes,Yes,No,Yes,1,0.10884985297760351,0
+1,0,70.0,70.0,Month-to-month,No,No,Yes,Yes,1,0.7843859700583664,1
+72,0,110.15,7881.2,Two year,Yes,Yes,Yes,No,0,0.0004428634827896365,0
+63,1,103.5,6479.4,Month-to-month,No,No,Yes,No,0,0.2620597004016099,1
+21,0,86.5,1808.7,Month-to-month,No,No,Yes,No,1,0.4536575886493183,1
+37,0,40.2,1525.35,One year,Yes,Yes,Yes,Yes,0,0.062275528049251294,0
+55,0,100.9,5552.05,One year,Yes,No,No,No,0,0.16503852985408157,0
+14,0,66.6,979.5,Month-to-month,No,Yes,Yes,No,0,0.23358104864728113,0
+53,0,71.85,3827.9,Month-to-month,Yes,Yes,Yes,Yes,0,0.020783887675256105,0
+50,0,84.15,4164.4,One year,No,Yes,Yes,Yes,0,0.22067407844540415,0
+38,1,102.6,4009.2,Month-to-month,No,No,Yes,No,0,0.4761524567191478,1
+30,1,99.7,2967.35,Month-to-month,No,No,No,No,1,0.5859272038704458,1
+28,0,59.9,1654.7,One year,Yes,Yes,No,No,0,0.030398154600442935,0
+46,1,59.9,2816.65,One year,No,Yes,Yes,No,1,0.12422869510330378,0
+67,0,20.55,1343.4,One year,No internet service,No internet service,No,No,0,0.004783013126034083,0
+1,0,45.95,45.95,Month-to-month,No,No,No,No,1,0.6608742162729865,1
+50,0,19.8,1013.2,Two year,No internet service,No internet service,Yes,No,0,0.007025170523899104,0
+56,0,98.0,5270.6,One year,Yes,No,Yes,No,0,0.20485948391331849,0
+1,0,19.95,19.95,Month-to-month,No internet service,No internet service,No,No,0,0.49175244945477825,1
+3,0,35.1,101.1,Month-to-month,Yes,Yes,Yes,No,0,0.31158593893470404,1
+72,0,109.55,8165.1,Two year,Yes,No,Yes,No,0,0.0014115280744896792,0
+48,0,60.35,2896.4,One year,Yes,Yes,No,No,1,0.057402601932676586,0
+9,0,39.55,373.0,One year,Yes,No,No,No,0,0.046653294199997676,0
+19,0,69.6,1394.55,Month-to-month,No,No,No,No,0,0.17457620187773948,0
+46,0,81.0,3846.35,Two year,Yes,Yes,Yes,Yes,0,0.0068962759810339514,0
+56,0,107.25,6033.3,One year,No,Yes,Yes,No,0,0.16241393837836057,0
+35,0,83.15,2848.45,Month-to-month,No,No,No,No,0,0.4063500005064469,1
+25,0,19.8,475.2,Two year,No internet service,No internet service,No,No,0,0.005695962342125253,0
+21,0,68.65,1493.2,Month-to-month,No,No,No,No,0,0.23572411517671904,0
+71,0,25.35,1847.55,Two year,No internet service,No internet service,Yes,Yes,0,0.0003096208516472963,0
+1,0,79.35,79.35,Month-to-month,No,No,Yes,No,1,0.9449409807531928,1
+62,0,84.5,5193.2,Two year,No,Yes,No,No,0,0.015361700103706466,0
+53,0,78.75,3942.45,One year,No,Yes,Yes,Yes,0,0.03441976725155094,0
+2,0,74.9,136.05,Month-to-month,No,No,No,No,0,0.5884696379331276,1
+72,1,93.05,6735.05,Two year,Yes,Yes,Yes,No,0,0.001587340663356065,0
+24,0,79.65,1928.7,Month-to-month,No,No,Yes,No,0,0.4237474740288818,1
+41,0,55.7,2237.55,Month-to-month,No,No,No,No,0,0.2926537565259578,1
+2,0,94.2,193.8,Month-to-month,No,No,No,Yes,1,0.8481105615077006,1
+2,0,67.75,116.65,Month-to-month,No,No,No,No,1,0.6401963756793695,1
+27,1,95.55,2510.2,Month-to-month,No,No,Yes,No,1,0.5407929569034192,1
+53,1,101.9,5549.4,Month-to-month,No,No,Yes,No,1,0.7670019047610325,1
+34,0,64.4,2088.75,One year,Yes,Yes,No,No,1,0.04050987560994578,0
+1,0,85.0,85.0,Month-to-month,No,No,No,No,0,0.8946251633742048,1
+48,0,19.55,883.35,Two year,No internet service,No internet service,Yes,Yes,0,0.0028187710420612315,0
+3,1,75.05,256.25,Month-to-month,No,No,No,No,1,0.616033650483451,1
+71,0,64.05,4492.9,Two year,Yes,Yes,Yes,Yes,0,0.01080832473235193,0
+24,0,85.95,2107.15,Month-to-month,No,Yes,No,No,0,0.2512512863164612,1
+5,1,70.05,302.6,Month-to-month,No,No,Yes,No,0,0.6210458242820959,1
+8,1,75.75,606.25,Month-to-month,No,No,No,No,1,0.567038963814217,1
+15,0,19.8,309.4,Month-to-month,No internet service,No internet service,No,No,0,0.26378825947588086,1
+2,1,74.7,165.4,Month-to-month,No,No,No,No,1,0.6049619049472051,1
+13,0,25.0,332.5,Two year,No internet service,No internet service,Yes,Yes,0,0.0023202868417716628,0
+17,1,85.35,1463.45,Month-to-month,Yes,No,Yes,No,1,0.43358378206906995,1
+24,0,58.35,1346.9,One year,Yes,Yes,Yes,No,0,0.03485274486824281,0
+50,0,20.55,1070.25,Two year,No internet service,No internet service,Yes,Yes,0,0.006797257431867206,0
+57,0,74.35,4317.35,Two year,Yes,No,No,No,0,0.007611149097766947,0
+3,1,25.3,77.75,Month-to-month,No,No,No,No,1,0.780967287721145,1
+37,0,91.15,3369.25,Month-to-month,Yes,No,No,No,0,0.10424536808999427,0
+71,0,25.6,1888.25,Two year,No internet service,No internet service,Yes,No,0,0.0008602145870394059,0
+72,0,66.5,4811.6,Two year,Yes,Yes,Yes,Yes,0,0.003822987803032257,0
+52,0,25.6,1334.5,Two year,No internet service,No internet service,No,Yes,0,0.007797688617491238,0
+4,0,19.85,63.0,Month-to-month,No internet service,No internet service,No,No,0,0.21917710598151913,0
+9,0,69.5,653.25,Month-to-month,Yes,Yes,No,No,0,0.23924185076282184,0
+7,1,74.85,485.25,Month-to-month,No,No,Yes,No,0,0.6364523476383106,1
+48,0,70.1,3238.4,Two year,Yes,No,Yes,Yes,0,0.020974975514451877,0
+47,0,58.6,2723.4,Month-to-month,No,No,Yes,No,0,0.2545143960901487,1
+4,1,72.75,317.75,Month-to-month,No,No,No,No,0,0.6143054473311641,1
+47,0,103.7,4730.6,One year,Yes,Yes,No,No,0,0.1521101485158196,0
+24,0,29.1,688.0,Month-to-month,No,No,Yes,No,0,0.43291725559006344,1
+1,0,50.45,50.45,Month-to-month,No,No,No,No,1,0.6266747634459625,1
+1,0,44.65,44.65,Month-to-month,No,Yes,No,No,1,0.2291033458069681,0
+1,0,19.25,19.25,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.16870547188537488,0
+48,0,108.1,5067.45,Two year,No,No,No,No,0,0.307845077043697,1
+27,0,20.1,562.6,One year,No internet service,No internet service,No,No,0,0.004438007488814126,0
+60,0,59.85,3483.45,Two year,Yes,Yes,Yes,No,0,0.009677703805128916,0
+26,0,56.05,1553.2,One year,No,No,No,No,0,0.0792902007973011,0
+51,1,19.6,967.9,Two year,No internet service,No internet service,No,No,0,0.005789141612923405,0
+4,0,79.0,303.15,Month-to-month,No,No,No,No,1,0.7575104823704419,1
+26,1,66.05,1652.4,Month-to-month,No,Yes,No,No,0,0.0634291837954622,0
+41,0,106.5,4282.4,Month-to-month,Yes,Yes,No,No,0,0.5612531626620154,1
+68,0,114.9,7843.55,Two year,Yes,Yes,Yes,No,0,0.08542903450987699,0
+45,0,54.65,2553.7,Two year,Yes,Yes,Yes,Yes,0,0.009355312276783535,0
+22,0,69.5,1498.2,One year,No,No,Yes,Yes,1,0.25652919545381503,1
+12,0,79.95,1043.4,Month-to-month,No,No,No,No,0,0.5086650335224776,1
+1,0,43.95,43.95,Month-to-month,No,No,No,No,0,0.4669467688086326,1
+7,0,94.1,701.3,Month-to-month,No,No,No,No,0,0.8381347812129216,1
+1,0,20.2,20.2,Month-to-month,No internet service,No internet service,No,No,1,0.34809880036018787,1
+13,0,23.9,300.8,Month-to-month,No,No,No,No,1,0.28232180142521757,1
+51,0,20.45,1042.65,Two year,No internet service,No internet service,No,No,0,0.004038976943152033,0
+4,0,44.8,169.65,Month-to-month,No,No,Yes,Yes,0,0.3195121737847025,1
+26,0,84.3,2281.6,Month-to-month,No,Yes,No,No,0,0.35974219022993353,1
+24,0,88.95,2072.75,Month-to-month,No,No,No,No,0,0.43706331024374573,1
+61,1,94.2,5895.45,Month-to-month,Yes,Yes,Yes,No,0,0.04243446628174677,0
+72,0,114.9,8496.7,Two year,Yes,Yes,No,No,0,0.0071909755976837155,0
+55,0,84.25,4589.85,One year,Yes,No,No,No,0,0.12448254916176876,0
+12,0,81.7,858.6,Month-to-month,Yes,No,No,No,1,0.34243865594773476,1
+64,0,93.4,5822.3,Two year,Yes,No,Yes,Yes,0,0.07683527413693443,0
+37,1,96.55,3580.3,Month-to-month,No,No,No,No,1,0.6552955325975959,1
+72,0,88.7,6301.7,Two year,Yes,Yes,Yes,No,0,0.0003852058228960959,0
+11,0,19.5,226.8,One year,No internet service,No internet service,No,No,0,0.018802808299111507,0
+52,1,109.1,5647.95,Month-to-month,Yes,No,Yes,No,0,0.23692802986742528,0
+58,0,44.1,2413.05,One year,No,No,Yes,Yes,0,0.13880848065678417,0
+4,0,55.2,220.65,Month-to-month,Yes,No,No,No,0,0.3023129374982093,1
+38,0,20.3,749.35,One year,No internet service,No internet service,Yes,Yes,0,0.004122861988555245,0
+3,0,20.85,60.65,Month-to-month,No internet service,No internet service,No,Yes,0,0.10149020730777586,0
+62,0,92.3,5731.45,One year,Yes,No,No,No,0,0.02803983147767177,0
+8,0,54.25,447.75,One year,Yes,Yes,No,No,0,0.06688798897976507,0
+16,0,19.75,313.4,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.1544127713991434,0
+8,0,43.55,335.4,Month-to-month,No,No,No,No,0,0.3934271218850023,1
+1,0,19.8,19.8,Month-to-month,No internet service,No internet service,No,No,1,0.3141855172625232,1
+52,0,50.2,2554.0,Two year,No,Yes,Yes,Yes,0,0.010238201134676361,0
+72,0,26.0,1776.0,Two year,No internet service,No internet service,Yes,No,0,0.000482477909447221,0
+16,1,69.65,1043.3,Month-to-month,No,No,No,No,0,0.43208645979663624,1
+18,0,89.6,1633.0,One year,No,No,No,No,0,0.18767674885982882,0
+1,0,20.25,20.25,Month-to-month,No internet service,No internet service,No,No,1,0.30817233110257736,1
+72,0,75.4,5480.25,Two year,No,No,Yes,Yes,0,0.05234632294362858,0
+49,0,20.7,1032.05,One year,No internet service,No internet service,Yes,No,0,0.01759509512185066,0
+1,0,44.0,44.0,Month-to-month,No,No,No,No,0,0.4669467688086326,1
+51,0,93.5,4619.55,One year,Yes,No,Yes,No,0,0.13245067914054,0
+72,1,97.25,7133.1,One year,No,No,Yes,No,0,0.011300457203086712,0
+72,1,77.35,5396.25,Two year,No,Yes,Yes,No,0,0.02200472585798269,0
+16,0,19.05,326.65,One year,No internet service,No internet service,No,No,0,0.003185277957241487,0
+16,0,84.9,1398.25,Month-to-month,Yes,Yes,Yes,Yes,0,0.3038515691491838,1
+1,0,19.65,19.65,Month-to-month,No internet service,No internet service,No,No,0,0.3227790010045057,1
+10,0,85.6,813.85,Month-to-month,No,No,Yes,No,1,0.7400202588292593,1
+57,0,100.75,5985.0,One year,No,No,Yes,No,0,0.27594912074182315,1
+32,0,90.8,3023.85,One year,Yes,No,Yes,Yes,0,0.12833073160418448,0
+72,0,101.3,7261.25,Two year,Yes,No,No,No,0,0.0021921874024845747,0
+58,1,97.8,5458.8,One year,No,No,Yes,No,0,0.3531045922079705,1
+23,0,73.75,1756.6,One year,No,Yes,No,No,0,0.10233497115753204,0
+25,1,89.5,2196.15,Month-to-month,No,No,No,No,1,0.6121219085033086,1
+32,0,19.45,674.55,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.3158189054984867,1
+69,0,104.0,7028.5,Two year,No,Yes,No,No,0,0.2539610973177183,1
+72,0,109.5,7854.9,Two year,Yes,Yes,Yes,Yes,0,0.0019109841982393621,0
+50,0,35.4,1748.9,One year,Yes,Yes,No,No,0,0.019831747907103785,0
+28,0,106.1,2847.4,One year,Yes,No,Yes,Yes,1,0.29626821575903955,1
+10,0,20.1,184.4,One year,No internet service,No internet service,Yes,No,0,0.029075325799021827,0
+58,0,94.7,5430.35,One year,No,Yes,Yes,Yes,0,0.1170291332163411,0
+7,1,75.4,533.05,Month-to-month,No,No,Yes,No,0,0.6523843849166977,1
+4,0,49.35,219.65,Month-to-month,Yes,No,No,Yes,1,0.32230687119165724,1
+34,0,60.8,2042.05,One year,Yes,No,Yes,Yes,0,0.038899203720653336,0
+70,0,115.15,8250.0,Two year,Yes,Yes,Yes,Yes,0,0.018952947695361377,0
+71,1,72.9,5139.65,One year,No,Yes,Yes,Yes,0,0.022032744782802618,0
+21,0,103.85,2215.0,Month-to-month,Yes,No,No,No,0,0.7793033633574404,1
+56,0,60.25,3282.75,One year,Yes,Yes,No,No,0,0.028970836079159297,0
+71,0,76.9,5522.7,Two year,Yes,Yes,No,Yes,0,0.0016679570517471624,0
+14,0,87.25,1258.6,Month-to-month,No,No,Yes,Yes,1,0.5196425920072923,1
+41,0,19.5,798.2,One year,No internet service,No internet service,Yes,Yes,0,0.00588844294549115,0
+3,0,74.4,215.8,Month-to-month,No,No,No,No,1,0.6286675442561737,1
+58,0,20.5,1191.4,Two year,No internet service,No internet service,Yes,Yes,0,0.004960052162828336,0
+72,0,65.7,4575.35,Two year,Yes,Yes,Yes,Yes,0,0.0017022682464044407,0
+13,0,89.4,1132.35,Month-to-month,No,Yes,No,No,1,0.6744096557460196,1
+43,0,79.15,3566.6,Two year,Yes,Yes,Yes,Yes,0,0.016813893459195255,0
+41,0,51.35,2075.1,One year,No,No,No,No,0,0.08671912641179508,0
+2,0,70.0,153.05,Month-to-month,No,No,No,No,1,0.517113940128257,1
+1,0,20.3,20.3,Month-to-month,No internet service,No internet service,No,No,0,0.28926131136755606,1
+4,0,79.9,324.3,Month-to-month,No,No,No,No,1,0.7139008553190613,1
+1,0,19.9,19.9,Month-to-month,No internet service,No internet service,No,No,0,0.49175244945477825,1
+72,0,114.1,8086.4,Two year,Yes,Yes,Yes,No,0,0.0006352355009003805,0
+69,0,64.15,4254.1,Two year,Yes,Yes,Yes,Yes,0,0.0034128605733996157,0
+27,0,45.85,1246.4,One year,No,No,Yes,Yes,0,0.042021819615559654,0
+14,0,59.8,824.85,Month-to-month,No,No,No,Yes,0,0.17727116911676283,0
+19,0,45.0,865.85,Month-to-month,No,No,No,No,0,0.38683687307159736,1
+18,0,95.95,1745.5,Month-to-month,No,No,Yes,No,0,0.5033854549831503,1
+5,0,90.35,434.5,Month-to-month,Yes,No,Yes,Yes,0,0.5002451917163082,1
+28,0,100.35,2799.0,One year,No,No,Yes,Yes,0,0.19039748496269873,0
+30,0,74.65,2308.6,One year,Yes,Yes,No,No,0,0.07786229711315837,0
+71,1,104.05,7413.55,Two year,No,No,No,No,0,0.33572755561865675,1
+1,0,53.95,53.95,Month-to-month,Yes,Yes,No,No,1,0.2784895417285495,1
+71,0,97.2,6910.3,Two year,Yes,No,Yes,Yes,0,0.01143735227728717,0
+32,0,62.45,2045.55,Month-to-month,No,No,Yes,Yes,0,0.1779128676259966,0
+70,1,75.5,5212.65,Two year,No,Yes,No,No,0,0.08436861570956068,0
+1,0,55.25,55.25,Month-to-month,No,No,No,No,0,0.6465143667400371,1
+1,0,71.0,71.0,Month-to-month,No,No,Yes,Yes,1,0.78775853112592,1
+4,1,48.75,179.85,Month-to-month,No,No,No,No,0,0.6306300994801612,1
+43,1,94.3,3953.15,Month-to-month,No,Yes,Yes,No,0,0.20441599779976374,0
+72,0,92.3,6719.9,Two year,Yes,Yes,Yes,No,0,0.0007814949036081102,0
+72,1,114.95,8196.4,Two year,Yes,Yes,Yes,Yes,0,0.0008946714230783965,0
+4,1,74.4,306.6,Month-to-month,No,No,Yes,No,1,0.6738634003338355,1
+24,0,24.6,605.25,One year,No internet service,No internet service,No,No,0,0.024088219465801006,0
+1,1,95.1,95.1,Month-to-month,No,No,Yes,No,1,0.8851940236741433,1
+1,0,18.85,18.85,Month-to-month,No internet service,No internet service,No,No,0,0.23987047885348325,0
+14,1,95.6,1273.3,Month-to-month,No,No,No,No,0,0.5799020674241384,1
+36,1,84.1,3021.6,Month-to-month,No,No,Yes,No,1,0.7094191019737136,1
+40,0,81.2,3292.3,Month-to-month,No,No,Yes,Yes,0,0.3162451551492964,1
+67,1,105.05,7171.7,Two year,Yes,Yes,No,No,0,0.07890925646678325,0
+69,0,92.15,6480.9,Two year,No,Yes,Yes,Yes,0,0.012040507974766948,0
+1,0,20.6,20.6,Month-to-month,No internet service,No internet service,No,No,0,0.43842641215897166,1
+10,0,40.25,411.45,One year,Yes,Yes,No,Yes,0,0.03769528830487167,0
+55,0,57.55,3046.4,Two year,Yes,Yes,Yes,Yes,1,0.005955719837474422,0
+68,0,113.15,7856.0,Two year,Yes,Yes,Yes,Yes,1,0.047422553937352355,0
+66,1,99.5,6822.15,Month-to-month,No,No,Yes,Yes,1,0.4576684511848967,1
+7,0,69.9,497.3,Month-to-month,No,No,No,No,0,0.39222829385153485,1
+10,0,20.15,220.8,Two year,No internet service,No internet service,Yes,Yes,0,0.0023343384806955637,0
+1,0,29.15,29.15,Month-to-month,No,Yes,No,No,0,0.3019824733397033,1
+55,0,19.35,1153.25,Two year,No internet service,No internet service,Yes,Yes,0,0.022585894452083186,0
+45,0,107.75,4882.8,Month-to-month,No,No,Yes,No,0,0.385202790180593,1
+10,0,67.8,653.15,Month-to-month,No,No,Yes,No,0,0.24817551764922052,0
+69,0,116.0,8182.85,Two year,Yes,Yes,Yes,No,0,0.01346554563905329,0
+1,1,85.05,85.05,Month-to-month,No,No,No,No,1,0.9354430223870267,1
+33,0,25.7,826.1,Two year,No internet service,No internet service,No,No,0,0.012037955954539936,0
+45,0,81.65,3618.7,Two year,Yes,Yes,No,No,0,0.004293160505725875,0
+1,0,44.75,44.75,Month-to-month,No,No,No,No,0,0.47441657203323806,1
+31,0,71.05,2168.15,Month-to-month,No,Yes,No,No,0,0.10860377470995142,0
+50,0,20.35,938.95,One year,No internet service,No internet service,Yes,Yes,0,0.0032549487815802186,0
+57,0,87.55,4884.85,Month-to-month,Yes,Yes,No,No,0,0.02321117896179632,0
+1,0,74.25,74.25,Month-to-month,No,No,No,No,1,0.8177593589457208,1
+2,0,75.8,160.75,Month-to-month,No,No,No,No,1,0.6660501740304455,1
+3,0,105.35,323.25,Month-to-month,No,No,No,No,1,0.6540815230176699,1
+67,1,94.65,6079.0,Month-to-month,No,No,Yes,No,0,0.38414729649621726,1
+42,1,104.75,4323.45,Month-to-month,No,No,No,No,1,0.8188937036615119,1
+70,0,26.0,2006.95,Two year,No internet service,No internet service,Yes,No,0,0.0016563183645137152,0
+71,0,20.85,1539.75,One year,No internet service,No internet service,Yes,No,0,0.0006929172972799999,0
+9,0,75.85,724.65,Month-to-month,No,No,No,No,0,0.48404634019333,1
+72,0,45.25,3139.8,Two year,Yes,Yes,Yes,Yes,0,0.0007855605578012727,0
+53,0,105.25,5576.3,One year,No,No,Yes,Yes,0,0.11298259053550876,0
+19,1,105.0,2007.25,Month-to-month,Yes,Yes,No,No,0,0.7593622233277783,1
+9,0,94.4,857.25,Month-to-month,No,No,No,No,1,0.7910316384934268,1
+72,0,105.5,7611.55,Two year,Yes,Yes,Yes,Yes,0,0.010876196617699986,0
+20,0,39.4,825.4,Two year,Yes,Yes,Yes,Yes,0,0.0032346460561464064,0
+43,0,20.0,817.95,One year,No internet service,No internet service,Yes,Yes,0,0.004357350178401161,0
+50,0,79.6,4024.2,Two year,No,Yes,No,No,0,0.021259028887298193,0
+55,0,89.8,4959.6,Month-to-month,Yes,No,Yes,No,0,0.0702645532947061,0
+2,0,94.2,167.5,Month-to-month,No,Yes,Yes,No,1,0.7627591878503108,1
+9,0,20.35,191.1,Two year,No internet service,No internet service,Yes,Yes,0,0.0019699000100753855,0
+10,0,33.9,298.45,Month-to-month,No,No,No,No,1,0.5254819062485288,1
+71,0,77.35,5550.1,Two year,Yes,Yes,No,No,0,0.0019023805524511499,0
+32,0,84.15,2585.95,Month-to-month,No,No,Yes,No,1,0.5458535098933164,1
+3,1,105.9,334.65,Month-to-month,No,No,Yes,No,1,0.841540489469697,1
+16,1,74.3,1178.25,Month-to-month,No,No,Yes,No,1,0.7327430701233231,1
+25,0,69.75,1729.35,Month-to-month,No,No,No,No,0,0.2575218210854977,1
+38,0,70.45,2597.6,One year,No,No,No,No,1,0.10780128803781125,0
+40,0,20.15,804.85,Two year,No internet service,No internet service,No,No,0,0.0006683845586013995,0
+61,0,24.2,1445.2,Two year,No internet service,No internet service,Yes,Yes,0,0.0018793582745569326,0
+25,0,20.05,520.1,One year,No internet service,No internet service,Yes,Yes,0,0.00950105450796048,0
+48,0,95.5,4627.85,Two year,No,Yes,No,Yes,1,0.08360089981153172,0
+3,0,69.55,222.3,Month-to-month,No,No,No,No,1,0.47715812047115563,1
+63,0,108.25,6780.1,Month-to-month,Yes,No,No,No,0,0.11699007284635188,0
+37,1,76.25,2841.55,Month-to-month,No,No,No,No,1,0.4294789642587953,1
+1,0,49.8,49.8,Month-to-month,Yes,No,No,No,0,0.36825399656377283,1
+17,0,80.85,1400.85,Month-to-month,No,No,Yes,Yes,1,0.46454368100399285,1
+3,0,69.35,191.35,Month-to-month,No,Yes,No,No,1,0.3493321967176207,1
+21,0,86.05,1818.9,Month-to-month,No,Yes,Yes,No,0,0.3741971702990693,1
+67,0,36.15,2434.45,Two year,Yes,No,Yes,Yes,0,0.00279646427177814,0
+34,0,20.1,682.1,One year,No internet service,No internet service,Yes,Yes,0,0.015384193653174075,0
+18,0,90.7,1597.25,Month-to-month,No,No,No,No,1,0.5118574968434342,1
+72,0,88.7,6501.35,Two year,Yes,Yes,Yes,Yes,0,0.0003871128970831459,0
+18,0,95.15,1779.95,Month-to-month,No,No,Yes,Yes,1,0.4230374728777483,1
+3,0,75.0,209.1,Month-to-month,No,No,No,No,1,0.60237744991873,1
+1,0,49.95,49.95,Month-to-month,No,No,No,No,1,0.49980363735634575,1
+10,0,72.15,794.25,Month-to-month,No,No,No,No,1,0.4490692285232995,1
+10,0,20.9,247.0,Month-to-month,No internet service,No internet service,No,No,0,0.10597977384789888,0
+29,0,20.0,540.05,One year,No internet service,No internet service,Yes,Yes,0,0.005525978772146968,0
+34,1,94.25,3217.55,Month-to-month,No,No,Yes,No,1,0.4209736868559896,1
+7,1,101.95,700.85,Month-to-month,No,No,Yes,No,1,0.8155783285705805,1
+69,0,86.9,6194.1,Two year,Yes,Yes,Yes,Yes,0,0.009134488789889747,0
+36,0,54.45,1893.5,One year,Yes,No,No,No,0,0.03255904551239646,0
+72,0,85.95,6151.9,Two year,No,Yes,Yes,No,0,0.0037314222877416745,0
+42,0,20.65,958.1,One year,No internet service,No internet service,No,No,0,0.005136617419303841,0
+42,0,99.0,4298.45,One year,Yes,No,No,No,0,0.14876988953315093,0
+67,0,43.9,3097.2,Two year,Yes,Yes,No,No,0,0.014025637240103856,0
+21,1,95.4,2025.1,Month-to-month,No,No,No,No,0,0.6157962504379847,1
+23,0,93.5,2341.55,Month-to-month,No,No,No,No,0,0.5012387011351341,1
+15,0,86.2,1270.2,Month-to-month,Yes,No,No,No,1,0.2505314039035478,1
+34,1,64.2,2106.3,One year,No,Yes,Yes,No,0,0.07906813190963835,0
+7,1,99.25,665.45,Month-to-month,No,No,Yes,No,1,0.9522409109816176,1
+9,0,20.4,184.1,Month-to-month,No internet service,No internet service,No,Yes,0,0.054409774011314825,0
+34,0,24.7,780.2,Month-to-month,No internet service,No internet service,Yes,No,0,0.04397143820379745,0
+1,0,35.55,35.55,Month-to-month,No,No,No,No,1,0.7041964899593212,1
+25,0,108.9,2809.05,Two year,No,Yes,No,No,0,0.06590555241826249,0
+72,0,115.5,8312.75,Two year,Yes,Yes,Yes,No,0,0.0016258974023508873,0
+1,0,20.55,20.55,Month-to-month,No internet service,No internet service,No,No,1,0.43842641215897166,1
+60,0,99.8,5985.75,Month-to-month,No,No,Yes,No,0,0.46053351818786303,1
+43,0,84.25,3539.25,One year,Yes,Yes,Yes,No,0,0.2900538512808495,1
+3,0,21.2,52.05,One year,No internet service,No internet service,No,No,0,0.06605816818793472,0
+72,1,84.1,5981.65,Two year,Yes,No,Yes,No,0,0.0015594357545415836,0
+2,0,45.35,89.5,Month-to-month,No,No,No,No,1,0.5474350632535121,1
+10,0,98.9,1064.95,One year,Yes,No,No,No,0,0.5357446060632794,1
+7,0,98.05,713.0,Month-to-month,No,No,No,No,1,0.9073016762545819,1
+33,0,51.45,1758.9,One year,No,Yes,Yes,No,0,0.05362476481578781,0
+31,0,81.15,2640.55,Month-to-month,No,No,No,No,0,0.30527606534459006,1
+38,1,94.75,3653.0,Month-to-month,No,No,No,No,0,0.3661246571075288,1
+24,0,84.35,1938.05,Month-to-month,Yes,Yes,No,No,0,0.14948608355858373,0
+28,0,59.55,1646.45,Month-to-month,No,No,No,No,0,0.11696036453916442,0
+72,0,38.5,2763.0,Two year,Yes,No,Yes,Yes,0,0.0006868429776702617,0
+20,0,19.25,375.25,Month-to-month,No internet service,No internet service,Yes,No,0,0.0051984950183175185,0
+60,0,79.0,4801.1,One year,Yes,Yes,No,No,0,0.015134453583377424,0
+4,1,89.2,346.2,Month-to-month,No,No,No,No,1,0.7331936975519779,1
+46,0,55.0,2473.95,Month-to-month,Yes,No,Yes,No,0,0.19817969966486929,0
+72,0,82.3,5815.15,Two year,Yes,Yes,Yes,Yes,0,0.0004496260280392991,0
+41,1,113.2,4689.5,Month-to-month,Yes,No,No,No,1,0.721902383293746,1
+65,1,100.75,6674.65,One year,Yes,No,Yes,No,0,0.05907489613956662,0
+43,0,29.3,1224.05,Month-to-month,No,No,Yes,Yes,0,0.3448153170986367,1
+21,0,64.85,1336.8,One year,Yes,No,No,Yes,0,0.08509460244948748,0
+54,0,20.4,1090.6,Two year,No internet service,No internet service,Yes,Yes,0,0.012437040077313392,0
+61,1,104.4,6405.0,One year,No,No,Yes,No,1,0.14726809751048334,0
+20,0,55.0,1165.55,Month-to-month,Yes,Yes,No,No,0,0.18907109182572288,0
+69,0,105.2,7386.05,One year,No,Yes,No,No,0,0.5585748771659597,1
+1,1,45.2,45.2,Month-to-month,No,No,No,No,0,0.7560368106239383,1
+33,1,93.55,3055.5,One year,Yes,Yes,Yes,No,0,0.2707023259015426,1
+19,0,20.85,467.5,Two year,No internet service,No internet service,No,Yes,0,0.0013978077576152113,0
+2,0,79.0,143.65,Month-to-month,No,No,No,No,1,0.8299380460584708,1
+13,0,63.15,816.8,Month-to-month,Yes,No,Yes,Yes,0,0.12261203703862526,0
+1,0,45.8,45.8,Month-to-month,No,No,No,No,0,0.6608742162729865,1
+55,0,55.7,3131.8,Month-to-month,Yes,No,Yes,Yes,0,0.09933048157188412,0
+22,0,95.1,2162.6,Month-to-month,No,No,No,No,0,0.4996397774746875,1
+27,1,75.5,1893.95,Month-to-month,No,No,Yes,No,1,0.30221045139046526,1
+13,1,89.05,1169.35,Month-to-month,No,Yes,Yes,No,1,0.7041527123690545,1
+26,0,50.35,1285.8,One year,No,No,Yes,Yes,0,0.0525143764214251,0
+35,0,20.1,655.3,Two year,No internet service,No internet service,Yes,Yes,0,0.007885352817898886,0
+56,1,104.75,5841.35,Month-to-month,No,No,No,No,0,0.6294697154067593,1
+1,0,95.45,95.45,Month-to-month,No,No,No,No,1,0.875304879557246,1
+1,1,74.3,74.3,Month-to-month,No,No,Yes,No,0,0.8837639460690488,1
+23,0,90.6,1943.2,Month-to-month,No,Yes,No,No,1,0.2246544615853251,0
+7,0,75.45,480.75,Month-to-month,No,No,No,No,1,0.5725566907451041,1
+22,0,104.6,2180.55,Month-to-month,Yes,Yes,Yes,No,0,0.7946445875303462,1
+56,0,59.5,3389.25,Two year,No,No,Yes,No,0,0.019752273819795996,0
+71,0,82.55,5832.65,Two year,Yes,Yes,Yes,No,0,0.0015960574583323507,0
+59,0,19.85,1188.25,Two year,No internet service,No internet service,Yes,Yes,0,0.004883239354283469,0
+18,0,96.05,1740.7,Month-to-month,Yes,No,No,No,1,0.6772241563469301,1
+60,0,61.35,3766.2,Two year,Yes,Yes,Yes,No,0,0.004905286554404659,0
+8,0,44.45,369.3,Month-to-month,No,No,No,No,0,0.26927047912092156,1
+1,0,19.75,19.75,Month-to-month,No internet service,No internet service,No,No,0,0.3141855172625232,1
+1,1,70.45,70.45,Month-to-month,No,No,Yes,No,1,0.6722527168433541,1
+28,0,82.85,2320.8,One year,Yes,No,Yes,Yes,0,0.0876145579509005,0
+18,0,74.15,1387.0,Month-to-month,No,No,No,No,0,0.3625632049129034,1
+24,0,90.35,2238.5,Month-to-month,No,No,No,No,1,0.450233307983333,1
+68,0,60.3,4109.0,Two year,No,Yes,Yes,Yes,0,0.00817321235756144,0
+71,0,104.65,7288.4,One year,Yes,No,Yes,Yes,0,0.013482094573634747,0
+64,0,19.7,1274.05,Two year,No internet service,No internet service,Yes,Yes,0,0.003993434869444014,0
+72,0,110.75,7751.7,Two year,Yes,No,Yes,No,0,0.0016157748312655754,0
+69,1,110.25,7467.55,Two year,Yes,Yes,No,No,0,0.14303245859261268,0
+67,0,53.4,3579.15,Month-to-month,No,Yes,No,No,0,0.011160005531983203,0
+20,1,80.7,1614.2,Month-to-month,No,No,No,No,0,0.4443716749335388,1
+25,0,18.7,383.65,Two year,No internet service,No internet service,Yes,Yes,0,0.0005677852320592578,0
+50,0,89.7,4304.5,Two year,No,Yes,No,No,0,0.00823685133835278,0
+6,0,48.95,273.25,Month-to-month,No,No,Yes,Yes,0,0.4683933648841809,1
+2,0,19.6,35.85,Month-to-month,No internet service,No internet service,No,Yes,1,0.053445830623650895,0
+18,0,20.1,407.05,One year,No internet service,No internet service,No,No,0,0.028719372026793564,0
+2,1,56.55,118.25,Month-to-month,No,No,No,No,0,0.5868903020996002,1
+3,0,40.15,130.75,Month-to-month,No,No,No,No,1,0.501108005484336,1
+9,0,69.4,571.45,Month-to-month,No,Yes,No,Yes,0,0.25907613134974755,1
+1,0,69.9,69.9,Month-to-month,No,No,No,No,1,0.8827485844082659,1
+70,0,113.65,7939.25,Two year,Yes,Yes,No,No,0,0.008584225464268506,0
+46,0,96.05,4399.5,Month-to-month,No,No,No,No,1,0.5275258634556108,1
+15,0,48.8,720.1,Month-to-month,No,No,No,No,0,0.4222579460583588,1
+53,0,19.85,1049.6,Two year,No internet service,No internet service,No,No,0,0.10849445370350964,0
+1,0,55.4,55.4,Month-to-month,No,No,No,No,1,0.6050110807286592,1
+29,0,19.35,601.6,Month-to-month,No internet service,No internet service,No,No,0,0.2379236542641645,0
+1,0,77.15,77.15,Month-to-month,No,No,No,No,1,0.9401770558110257,1
+69,0,60.05,4176.7,Two year,Yes,Yes,No,No,0,0.011951234425010247,0
+63,1,36.1,2298.9,One year,Yes,Yes,Yes,No,0,0.014072230875568269,0
+51,1,25.0,1260.7,One year,No internet service,No internet service,No,No,0,0.019908031632261066,0
+64,0,73.55,4764.0,Month-to-month,Yes,No,Yes,No,0,0.19066785853808374,0
+52,0,84.05,4326.8,Month-to-month,Yes,Yes,Yes,Yes,0,0.15112712414613358,0
+70,0,59.5,4144.8,Two year,Yes,Yes,Yes,Yes,0,0.00615107673940778,0
+9,0,54.8,452.8,Month-to-month,No,Yes,Yes,Yes,0,0.3818654159200095,1
+3,0,83.75,247.25,Month-to-month,No,No,No,No,1,0.7248962784760107,1
+70,0,74.8,5315.8,Two year,Yes,Yes,Yes,No,0,0.12551253329403086,0
+21,0,84.1,1737.45,Month-to-month,No,No,No,No,0,0.4725037351341302,1
+5,1,75.55,349.65,Month-to-month,No,No,No,No,1,0.5723567844357059,1
+20,0,108.2,2203.7,Month-to-month,Yes,Yes,No,No,0,0.4260154063537287,1
+72,1,109.75,8075.35,Two year,Yes,Yes,Yes,No,0,0.001650505129823137,0
+72,0,20.3,1401.15,Two year,No internet service,No internet service,Yes,Yes,0,3.606118980645793e-05,0
+2,1,70.65,142.35,Month-to-month,No,No,No,No,1,0.6384206252968665,1
+23,0,75.3,1702.9,Month-to-month,No,No,Yes,Yes,0,0.28000861459375354,1
+4,0,20.95,85.5,Month-to-month,No internet service,No internet service,No,No,1,0.09460333345625933,0
+32,0,80.35,2596.15,Month-to-month,No,No,No,No,1,0.36806100511461043,1
+36,0,89.65,3348.1,One year,Yes,Yes,No,No,0,0.05725396039453958,0
+24,0,49.7,1218.25,Month-to-month,No,No,No,No,0,0.22336720287587905,0
+6,0,49.5,312.7,Month-to-month,No,Yes,No,No,0,0.3496585924950972,1
+23,0,59.7,1414.2,Two year,No,Yes,Yes,Yes,0,0.0040611487916776086,0
+48,0,20.65,1057.0,Two year,No internet service,No internet service,Yes,Yes,0,0.009398600480780825,0
+28,0,54.9,1505.15,Month-to-month,No,Yes,No,No,0,0.04151682323607937,0
+52,1,49.15,2550.9,Month-to-month,No,No,No,No,1,0.22622611700420994,0
+3,0,74.95,212.4,Month-to-month,No,No,No,No,0,0.60237744991873,1
+2,0,80.55,184.1,Month-to-month,No,No,No,No,1,0.6836444853224715,1
+4,0,19.95,68.2,One year,No internet service,No internet service,No,No,0,0.026094093879343472,0
+5,0,69.7,316.9,Month-to-month,No,No,No,No,1,0.47207921315734364,1
+1,1,69.6,69.6,Month-to-month,No,No,No,No,1,0.9460507812392357,1
+66,0,19.75,1344.5,Two year,No internet service,No internet service,Yes,Yes,0,0.007007730611299431,0
+52,0,102.7,5138.1,Month-to-month,No,Yes,Yes,No,0,0.3202021798042712,1
+1,0,24.6,24.6,Month-to-month,No,No,No,No,1,0.5822871783839325,1
+35,0,89.2,3251.3,One year,Yes,Yes,No,No,0,0.08189071867168692,0
+3,0,55.8,154.55,Month-to-month,No,Yes,Yes,No,0,0.30116896897915774,1
+66,1,102.85,6976.75,One year,No,Yes,No,No,0,0.5684947238129661,1
+59,0,68.7,4070.95,One year,Yes,Yes,No,No,0,0.01351865157644199,0
+52,0,25.75,1345.85,Two year,No internet service,No internet service,Yes,Yes,0,0.008652681640317213,0
+8,0,73.5,632.2,Month-to-month,No,No,No,No,0,0.5287490807007045,1
+5,0,53.8,283.95,Month-to-month,Yes,No,No,No,0,0.28686290205940235,1
+4,0,44.55,174.3,Month-to-month,No,No,No,No,1,0.3329889129840698,1
+50,0,70.5,3486.65,Two year,Yes,Yes,Yes,Yes,0,0.005528804604802843,0
+62,0,108.15,6825.65,Two year,Yes,Yes,Yes,Yes,0,0.19007471221041183,0
+61,0,19.45,1336.35,One year,No internet service,No internet service,No,No,0,0.04485344277656674,0
+55,0,85.5,4713.4,Month-to-month,No,No,Yes,Yes,0,0.39976400690053965,1
+5,0,20.05,95.55,Month-to-month,No internet service,No internet service,No,No,0,0.119413271890329,0
+35,0,54.95,1916.0,One year,Yes,Yes,Yes,Yes,0,0.03445692785284706,0
+22,0,89.1,1949.4,Month-to-month,No,No,No,Yes,0,0.44082436125991437,1
+57,0,53.35,3090.05,Two year,No,Yes,No,No,0,0.049566608887839037,0
+57,1,95.25,5427.05,Month-to-month,No,No,Yes,No,1,0.33673722880747814,1
+64,0,19.45,1225.65,Two year,No internet service,No internet service,Yes,No,0,0.005906731621325159,0
+26,0,95.85,2475.35,One year,Yes,Yes,No,No,0,0.1617700356200922,0
+39,1,99.1,3877.95,One year,Yes,No,Yes,No,0,0.11931322330348831,0
+19,0,59.8,1130.85,Month-to-month,No,No,Yes,No,0,0.33823888873267455,1
+31,0,93.8,3019.5,Month-to-month,No,No,Yes,No,1,0.554928727283858,1
+6,0,19.85,119.3,Month-to-month,No internet service,No internet service,Yes,Yes,0,0.17003037921021166,0
+52,0,89.45,4577.75,Two year,No,No,No,No,0,0.025406131471114507,0
+53,0,85.7,4616.1,Month-to-month,Yes,Yes,Yes,Yes,0,0.045740056951559326,0
+56,1,111.95,6418.9,One year,No,Yes,No,No,1,0.2685076770851483,1
+56,0,75.85,4261.2,Two year,Yes,Yes,Yes,Yes,0,0.006285772031703823,0
+49,0,99.8,4872.45,Month-to-month,No,No,Yes,Yes,1,0.4431926703260257,1
+39,0,25.0,1004.35,Two year,No internet service,No internet service,No,Yes,0,0.002845909048566709,0
+61,0,99.15,6010.05,Month-to-month,No,No,Yes,Yes,1,0.22312265973860787,0
+43,0,34.0,1505.35,Month-to-month,Yes,Yes,Yes,No,0,0.18715765856083505,0
+5,0,19.55,99.6,One year,No internet service,No internet service,No,No,0,0.019172155435878992,0
+11,0,20.3,246.3,Month-to-month,No internet service,No internet service,No,No,0,0.12948976107509236,0
+2,0,24.85,62.0,Month-to-month,No internet service,No internet service,No,No,0,0.13904852775116608,0
+13,0,96.65,1244.5,Month-to-month,Yes,No,No,No,1,0.5959876165061112,1
+72,0,81.0,5750.0,Two year,Yes,Yes,Yes,Yes,0,0.0003836668105959537,0
+46,1,69.1,3255.35,One year,No,Yes,No,No,0,0.13050235765164592,0
+71,0,108.55,7616.0,Two year,Yes,Yes,Yes,No,0,0.2969731631859445,1
+36,0,87.55,3078.1,Month-to-month,No,Yes,No,No,1,0.31444986337966674,1
+64,0,108.5,6880.85,One year,Yes,Yes,Yes,No,0,0.10039965060838836,0
+1,0,75.3,75.3,Month-to-month,Yes,No,No,No,1,0.5904207838556541,1
+15,0,84.3,1308.4,Month-to-month,No,No,Yes,No,1,0.5068337302412071,1
+36,0,20.0,666.75,One year,No internet service,No internet service,Yes,No,0,0.015568922381922074,0
+6,0,40.55,217.5,Two year,No,Yes,Yes,Yes,0,0.005156871213667748,0
+30,0,50.0,1474.9,Month-to-month,No,No,Yes,No,0,0.12034683888123164,0
+1,0,59.85,59.85,Month-to-month,No,No,No,No,1,0.5924489820288039,1
+13,0,80.85,1008.7,Month-to-month,No,No,No,No,1,0.4372316147960619,1
+61,0,20.4,1226.45,One year,No internet service,No internet service,Yes,Yes,0,0.011342385606419522,0
+72,0,107.7,7919.8,Two year,Yes,Yes,Yes,Yes,0,0.0006125356782743747,0
+67,0,74.0,4868.4,Two year,Yes,Yes,Yes,Yes,0,0.1260117319645147,0
+34,0,79.95,2727.3,One year,Yes,Yes,No,No,0,0.10633533745416081,0
+72,0,20.5,1502.25,Two year,No internet service,No internet service,Yes,No,0,0.00014063743795156723,0
+46,0,65.65,3047.15,Two year,Yes,Yes,Yes,No,0,0.00874922506041761,0
+7,0,75.1,552.95,Month-to-month,No,No,No,No,1,0.5724553699801386,1
+7,1,76.45,503.6,Month-to-month,Yes,No,No,No,1,0.35899199090866296,1
+72,0,67.8,4804.65,Two year,Yes,Yes,Yes,No,0,0.0025551176338031736,0
+32,0,86.1,2723.75,Month-to-month,No,No,Yes,Yes,0,0.474414535212744,1
+39,0,53.85,2200.7,Two year,No,Yes,No,No,0,0.0665200294615753,0
+47,0,96.1,4391.45,One year,Yes,No,Yes,Yes,0,0.13498441138237535,0
+50,1,95.05,4888.7,Month-to-month,No,No,Yes,No,1,0.5543874326271334,1
+58,0,19.55,1108.8,One year,No internet service,No internet service,Yes,Yes,0,0.03222456015155862,0
+41,0,81.3,3190.65,Month-to-month,Yes,No,No,No,0,0.21469970908144276,0
+4,1,83.25,308.05,Month-to-month,No,No,Yes,No,0,0.734807848817945,1
+32,0,61.4,1864.65,Month-to-month,Yes,Yes,Yes,Yes,0,0.03622957485404596,0
+1,0,20.75,20.75,Month-to-month,No internet service,No internet service,No,No,0,0.4079059405956683,1
+19,0,19.65,358.15,Two year,No internet service,No internet service,No,No,0,0.0016963970615090792,0
+62,1,104.85,6312.9,One year,Yes,No,Yes,No,0,0.07998625173425364,0
+1,0,74.1,74.1,One year,No,Yes,No,No,0,0.12678588687931425,0
+12,0,61.65,713.75,Month-to-month,Yes,Yes,No,No,1,0.19220849835713508,0
+48,0,45.3,2145.0,Month-to-month,Yes,No,Yes,No,1,0.08802752398259919,0
+3,0,64.5,177.4,Month-to-month,Yes,Yes,No,Yes,0,0.1390223233713055,0
+40,0,78.85,3126.85,Month-to-month,No,Yes,Yes,No,0,0.16161745637885347,0
+19,0,25.15,468.35,Month-to-month,No,No,No,No,0,0.22383144210080258,0
+1,0,70.25,70.25,Month-to-month,No,No,No,No,1,0.6960809955221611,1
+67,0,24.9,1680.25,Two year,No internet service,No internet service,Yes,Yes,0,0.0014849166459086954,0
+16,0,100.7,1522.7,Month-to-month,Yes,No,Yes,Yes,0,0.802224016085392,1
+1,0,19.55,19.55,Month-to-month,No internet service,No internet service,No,No,0,0.33609116660257776,1
+21,0,53.15,1183.2,Two year,Yes,Yes,No,Yes,0,0.003423214818112901,0
+29,1,35.65,1025.15,Month-to-month,No,No,Yes,Yes,0,0.1813147755641319,0
+20,1,94.3,1818.3,One year,Yes,Yes,Yes,Yes,0,0.20290774391401561,0
+13,0,94.1,1215.6,Month-to-month,No,No,Yes,No,1,0.7152746976781349,1
+9,0,29.95,248.95,Month-to-month,No,No,Yes,Yes,1,0.312439319910852,1
+51,0,83.25,4089.45,Two year,Yes,Yes,Yes,No,0,0.012320467420732503,0
+60,0,79.05,4663.4,Month-to-month,Yes,Yes,Yes,Yes,0,0.018279360613752363,0
+20,1,79.15,1520.9,Month-to-month,Yes,No,No,No,1,0.3407257399099094,1
+9,0,34.7,296.1,Month-to-month,No,No,No,No,1,0.5254819062485288,1
+8,1,80.65,633.3,Month-to-month,No,No,Yes,No,1,0.7453777200738626,1
+63,0,79.8,5034.05,Two year,No,Yes,Yes,No,0,0.0091626721674454,0
+10,0,65.9,660.05,One year,No,No,Yes,Yes,0,0.28157954131411217,1
+3,0,69.95,220.45,One year,No,No,No,No,0,0.18669103993144515,0
+44,0,20.6,926.0,One year,No internet service,No internet service,Yes,Yes,0,0.004036733386861861,0
+8,0,51.3,411.6,Month-to-month,Yes,No,Yes,Yes,0,0.247858812692304,0
+61,0,106.0,6547.7,One year,Yes,No,Yes,Yes,1,0.08885103655050694,0
+43,0,99.3,4209.95,Month-to-month,No,No,Yes,Yes,0,0.7024497151378348,1
+43,0,56.35,2391.15,One year,No,No,Yes,No,0,0.24189615813965085,0
+5,0,50.6,249.95,Month-to-month,No,No,No,No,1,0.44494169852335774,1
+29,0,69.05,1958.45,One year,Yes,Yes,Yes,Yes,0,0.025186509435916663,0
+54,1,99.05,5295.7,Month-to-month,No,No,Yes,No,0,0.5875299992183748,1
+50,0,98.25,4858.7,One year,No,No,Yes,No,0,0.19454852985231144,0
+68,0,88.15,6148.45,Two year,Yes,Yes,No,No,0,0.01373957412436875,0
+1,1,69.25,69.25,Month-to-month,No,No,Yes,Yes,1,0.9372852419123108,1
+72,0,108.3,7679.65,Two year,Yes,Yes,Yes,Yes,0,0.010397648121761614,0
+55,0,73.1,4144.9,Month-to-month,No,No,No,No,0,0.30020179226063165,1
+3,0,70.3,220.4,Month-to-month,No,No,No,No,0,0.6433669468918628,1
+1,0,19.05,19.05,Month-to-month,No internet service,No internet service,No,No,0,0.23987047885348325,0
+7,0,19.85,144.15,Two year,No internet service,No internet service,Yes,Yes,0,0.004794741469113703,0
+9,1,84.4,732.5,Month-to-month,No,No,No,No,1,0.7008145299103175,1
+37,0,35.8,1316.9,Two year,No,No,No,No,0,0.007625577238743202,0
+62,0,86.1,5215.25,Two year,Yes,Yes,Yes,Yes,0,0.007834748974872647,0
+56,0,61.3,3346.8,Two year,Yes,No,Yes,Yes,0,0.004793204977100417,0
+27,0,24.5,761.95,Two year,No internet service,No internet service,Yes,Yes,0,0.012489001991551115,0
+49,0,87.2,4345.0,One year,Yes,Yes,Yes,Yes,0,0.057815527913248545,0
+28,0,20.3,487.95,Two year,No internet service,No internet service,Yes,Yes,0,0.0026875813996568867,0
+5,0,20.65,93.55,Month-to-month,No internet service,No internet service,No,No,0,0.07722024229704884,0
+56,0,19.7,1051.9,Two year,No internet service,No internet service,No,No,0,0.24529754879516316,0
+72,0,70.45,5165.7,Two year,Yes,Yes,Yes,Yes,0,0.0009858750631512095,0
